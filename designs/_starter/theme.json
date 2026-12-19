@@ -1,0 +1,21 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "color": {"palette": [
+      {"slug": "base", "name": "Base", "color": "#ffffff"},
+      {"slug": "contrast", "name": "Contrast", "color": "#111111"},
+      {"slug": "accent", "name": "Accent", "color": "#2f6b3a"}
+    ]},
+    "typography": {
+      "fontFamilies": [{"slug": "body", "name": "Body", "fontFamily": "system-ui, sans-serif"}],
+      "fontSizes": [
+        {"slug": "small", "name": "Small", "size": "0.875rem"},
+        {"slug": "medium", "name": "Medium", "size": "1rem"},
+        {"slug": "x-large", "name": "XL", "size": "2.5rem", "fluid": {"min": "1.75rem", "max": "2.5rem"}}
+      ]
+    },
+    "spacing": {"spacingSizes": [{"slug": "40", "name": "4", "size": "1rem"}, {"slug": "60", "name": "6", "size": "2rem"}]},
+    "layout": {"contentSize": "720px", "wideSize": "1200px"}
+  }
+}

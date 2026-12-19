@@ -1,0 +1,33 @@
+:root {
+  --wp--preset--color--base: #FFF8EC;
+  --wp--preset--color--surface: #FFFFFF;
+  --wp--preset--color--contrast: #1F3347;
+  --wp--preset--color--muted: #51657A;
+  --wp--preset--color--sky: #CFEBFA;
+  --wp--preset--color--sky-deep: #1B6FA8;
+  --wp--preset--color--sun: #FFC83D;
+  --wp--preset--color--sun-soft: #FFF0BF;
+  --wp--preset--color--coral: #D63F2B;
+  --wp--preset--color--coral-soft: #FFE0D9;
+  --wp--preset--color--court: #1F6B45;
+  --wp--preset--color--court-soft: #DDF0E3;
+  --wp--preset--color--line: #EADFC8;
+  --wp--preset--font-family--heading: 'Baloo 2', 'Nunito', system-ui, sans-serif;
+  --wp--preset--font-family--body: 'Nunito Sans', system-ui, sans-serif;
+  --wp--preset--font-size--small: 0.875rem;
+  --wp--preset--font-size--medium: 1.0625rem;
+  --wp--preset--font-size--large: clamp(1.125rem, calc(1.125rem + ((1vw - 0.2rem) * 1.2)), 1.375rem);
+  --wp--preset--font-size--x-large: clamp(1.75rem, calc(1.75rem + ((1vw - 0.2rem) * 1.2)), 2.5rem);
+  --wp--preset--font-size--xx-large: clamp(2.5rem, calc(2.5rem + ((1vw - 0.2rem) * 1.2)), 4.25rem);
+  --wp--preset--spacing--20: 0.5rem;
+  --wp--preset--spacing--30: 0.75rem;
+  --wp--preset--spacing--40: 1rem;
+  --wp--preset--spacing--50: 1.5rem;
+  --wp--preset--spacing--60: 2rem;
+  --wp--preset--spacing--70: 3rem;
+  --wp--preset--spacing--80: 5rem;
+  --wp--preset--shadow--soft: 0 2px 4px rgba(31,51,71,.06), 0 10px 28px rgba(31,51,71,.10);
+  --wp--preset--shadow--lift: 0 4px 8px rgba(31,51,71,.08), 0 18px 40px rgba(31,51,71,.16);
+  --wp--style--global--content-size: 760px;
+  --wp--style--global--wide-size: 1200px;
+}

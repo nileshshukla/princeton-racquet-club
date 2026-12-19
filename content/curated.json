@@ -1,0 +1,244 @@
+{
+  "_note": "Hand-picked from content/site.json. Image paths are relative to content/. Many legacy photos are only 640px wide; the ones marked hero are 1600px.",
+  "images": {
+    "hero_indoor_wide": "media/2025/05/673A3883-scaled.jpg",
+    "hero_indoor_hall": "media/2026/08/IMG_1407-2-scaled.jpeg",
+    "hero_outdoor_adults": "media/2020/11/img_7177-1.jpg",
+    "hero_juniors_outdoor": "media/2026/10/IMG_8371-scaled.jpeg",
+    "hero_coach_juniors": "media/2016/01/20140729_104637.jpg",
+    "hero_usta_team": "media/2023/10/Knights-Nationals-scaled.jpg",
+    "clay_courts": "media/2020/10/IMG_6336-e1602454629887.jpg",
+    "outdoor_hard": "media/2016/01/hard-courts.jpg",
+    "outdoor_fall": "media/2016/01/outside_b_jpg.jpg",
+    "aerial": "media/2016/01/aerial-view-of-PRC-facilities-1.jpg",
+    "entrance_garden": "media/2017/05/IMG_4433.jpg",
+    "sign_welcome": "media/2016/01/photo.jpg",
+    "barn_court": "media/2016/01/barn-court.jpg",
+    "barn_court_2": "media/2021/10/IMG_9983-rotated.jpg",
+    "main_courts": "media/2016/01/main-courts-players.jpg",
+    "ten_and_under": "media/2016/01/10-and-under-Ct-2-teaching-court.jpg",
+    "camp_kids": "media/2019/08/IMG_3046.jpg",
+    "junior_league": "media/2016/01/Jr-League.jpg",
+    "adult_clinic": "media/2016/01/Adult-Clinic.jpg",
+    "pickleball_men": "media/2026/04/IMG_3621-scaled.jpg",
+    "pickleball_women": "media/2026/04/IMG_3620.jpg",
+    "pro_shop": "media/2016/01/Pro-shop-racquets.jpg",
+    "stringing": "media/2016/01/JR-stringing.jpg",
+    "facility_award": "media/2016/01/Facilty-Andy.jpg",
+    "rainbow": "media/2016/01/Rainbow.jpg",
+    "logo": "media/2016/01/PRC-Logo-1.png"
+  },
+  "alert": {
+    "post_slug": "holiday-schedule-december-24-jan-3",
+    "text": "Holiday schedule: Dec 24 to Jan 3. Winter Session registration is open."
+  },
+  "current_session": {
+    "name": "Winter 2027 Session",
+    "dates": "January 4 to mid April",
+    "juniors_path": "/junior-winter-schedule/",
+    "adults_path": "/tennis-network/adult-programs/adult-winter-instructional-programs/"
+  },
+  "stats": [
+    {
+      "value": "16",
+      "label": "courts"
+    },
+    {
+      "value": "6",
+      "label": "indoor DecoTurf courts"
+    },
+    {
+      "value": "6",
+      "label": "outdoor Har-Tru clay courts"
+    },
+    {
+      "value": "4",
+      "label": "outdoor hard courts"
+    }
+  ],
+  "programs": [
+    {
+      "key": "hot-shots",
+      "title": "Hot Shots",
+      "audience": "juniors",
+      "ages": "4 to 6",
+      "summary": "First steps on court with small racquets, soft balls and lots of games.",
+      "path": "/tennis-network/junior-programs/",
+      "image": "media/2016/01/10-and-under-Ct-2-teaching-court.jpg"
+    },
+    {
+      "key": "ten-and-under",
+      "title": "USTA 10 and Under",
+      "audience": "juniors",
+      "ages": "7 to 10",
+      "summary": "Red, orange and green ball progressions on Court 2, our favourite teaching court.",
+      "path": "/tennis-network/junior-programs/",
+      "image": "media/2016/01/20140729_104637.jpg"
+    },
+    {
+      "key": "junior-dev",
+      "title": "Junior Developmental",
+      "audience": "juniors",
+      "ages": "11 to 17",
+      "summary": "Technique, footwork and match play for players building a complete game.",
+      "path": "/tennis-network/junior-programs/",
+      "image": "media/2026/10/IMG_8371-scaled.jpeg"
+    },
+    {
+      "key": "high-performance",
+      "title": "High School Prep and High Performance",
+      "audience": "juniors",
+      "ages": "Teens",
+      "summary": "Team prep, tournament training and high performance groups.",
+      "path": "/tennis-network/junior-programs/junior-tournaments/",
+      "image": "media/2016/01/Jr-League.jpg"
+    },
+    {
+      "key": "camp",
+      "title": "Summer Tennis Camp",
+      "audience": "juniors",
+      "ages": "Summer",
+      "summary": "The popular PRC summer camp on clay and hard courts.",
+      "path": "/tennis-network/summer-tennis-camps/",
+      "image": "media/2019/08/IMG_3046.jpg"
+    },
+    {
+      "key": "adult-clinics",
+      "title": "Adult Clinics and Lessons",
+      "audience": "adults",
+      "ages": "All levels",
+      "summary": "Daytime, evening and weekend group lessons and drills, indoors and out.",
+      "path": "/tennis-network/adult-programs/",
+      "image": "media/2020/11/img_7177-1.jpg"
+    },
+    {
+      "key": "leagues",
+      "title": "Leagues and Tournaments",
+      "audience": "adults",
+      "ages": "USTA and social",
+      "summary": "USTA, CJWTL and social league play, plus club tournaments.",
+      "path": "/tennis-network/adult-programs/adult-leagues-and-tournaments/",
+      "image": "media/2023/10/Knights-Nationals-scaled.jpg"
+    },
+    {
+      "key": "private",
+      "title": "Private Lessons",
+      "audience": "adults",
+      "ages": "Juniors and adults",
+      "summary": "One-on-one and semi-private lessons with Tennis Network professionals.",
+      "path": "/tennis-network/",
+      "image": "media/2016/01/main-courts-players.jpg"
+    },
+    {
+      "key": "pickleball",
+      "title": "Pickleball",
+      "audience": "multi",
+      "ages": "All levels",
+      "summary": "Supervised play, open play and court rentals in the Barn and Court 2.",
+      "path": "/pickleball/",
+      "image": "media/2026/04/IMG_3621-scaled.jpg"
+    },
+    {
+      "key": "badminton",
+      "title": "Badminton",
+      "audience": "multi",
+      "ages": "All levels",
+      "summary": "Two private courts lined for badminton, open time, contracts and coaching with Coach Kul.",
+      "path": "/badminton/",
+      "image": "media/2016/01/barn-court.jpg"
+    }
+  ],
+  "rates": {
+    "source_paths": [
+      "/about-us/facilities-and-features/indoor-complex/",
+      "/about-us/facilities-and-features/outdoor-complex/",
+      "/tennis-network/",
+      "/pickleball/"
+    ],
+    "outdoor": [
+      {
+        "item": "Clay court (6), per hour",
+        "premier": "$20",
+        "member": "$22"
+      },
+      {
+        "item": "Hard court (4), per hour",
+        "premier": "$18",
+        "member": "$20"
+      },
+      {
+        "item": "Indoor court, summer (Jun 16 to Sep 2), per hour",
+        "premier": "$36",
+        "member": "$39"
+      }
+    ],
+    "lessons": [
+      {
+        "item": "Private lesson, 1 hour",
+        "premier": "$110",
+        "member": "$115"
+      },
+      {
+        "item": "Semi-private, half hour per person",
+        "premier": "$55",
+        "member": "$58"
+      },
+      {
+        "item": "Group of 3 to 6",
+        "premier": "See front desk",
+        "member": "See front desk"
+      }
+    ],
+    "pickleball": [
+      {
+        "item": "Supervised play",
+        "premier": "$18",
+        "member": "$21"
+      },
+      {
+        "item": "Open play",
+        "premier": "$10",
+        "member": "$13"
+      }
+    ]
+  },
+  "facility_features": [
+    {
+      "title": "Pro Shop and Stringing",
+      "text": "Prince and Babolat racquets to demo and buy, plus stringing and regripping with 24 hour express service."
+    },
+    {
+      "title": "Locker Rooms",
+      "text": "Restrooms, lockers and showers in both the main building and the Barn."
+    },
+    {
+      "title": "Lobbies",
+      "text": "A spacious upper lobby with court side viewing and two lower lobbies for before and after your match."
+    },
+    {
+      "title": "Coffee and Snacks",
+      "text": "Complimentary coffee and tea in the lower lobby, plus snack and beverage machines."
+    },
+    {
+      "title": "Free WiFi",
+      "text": "Free internet access throughout the club."
+    },
+    {
+      "title": "All Purpose Room",
+      "text": "Stretching and warm-up area with free weights. Also used for meetings and seminars."
+    },
+    {
+      "title": "Memorial Garden",
+      "text": "A quiet garden beside the clay courts where trees honour players we remember."
+    },
+    {
+      "title": "Solar Powered",
+      "text": "Committed to renewable energy, with a solar array completed in 2012."
+    }
+  ],
+  "location": {
+    "lat": 40.3808,
+    "lon": -74.5853,
+    "source": "OpenStreetMap tennis court polygons at Raymond Road and Sandor Drive, South Brunswick"
+  }
+}

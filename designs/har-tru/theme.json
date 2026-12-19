@@ -1,0 +1,66 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "palette": [
+        {"slug": "base", "name": "Cream", "color": "#f7f0e2"},
+        {"slug": "paper", "name": "Paper", "color": "#fffaf0"},
+        {"slug": "sand", "name": "Sand", "color": "#ead9ba"},
+        {"slug": "clay", "name": "Clay", "color": "#a9482a"},
+        {"slug": "clay-light", "name": "Clay Light", "color": "#d98a62"},
+        {"slug": "pine", "name": "Pine", "color": "#1f3d2e"},
+        {"slug": "pine-light", "name": "Pine Light", "color": "#3f6a53"},
+        {"slug": "contrast", "name": "Charcoal", "color": "#2b2723"},
+        {"slug": "muted", "name": "Muted", "color": "#5d544b"}
+      ]
+    },
+    "typography": {
+      "fluid": true,
+      "fontFamilies": [
+        {"slug": "display", "name": "Young Serif", "fontFamily": "'Young Serif', 'DM Serif Display', Georgia, serif"},
+        {"slug": "body", "name": "DM Sans", "fontFamily": "'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif"},
+        {"slug": "hand", "name": "Caveat", "fontFamily": "'Caveat', 'Segoe Print', cursive"}
+      ],
+      "fontSizes": [
+        {"slug": "small", "name": "Small", "size": "0.875rem"},
+        {"slug": "medium", "name": "Medium", "size": "1.0625rem"},
+        {"slug": "large", "name": "Large", "size": "1.25rem", "fluid": {"min": "1.125rem", "max": "1.375rem"}},
+        {"slug": "x-large", "name": "XL", "size": "1.75rem", "fluid": {"min": "1.5rem", "max": "2.125rem"}},
+        {"slug": "xx-large", "name": "XXL", "size": "3rem", "fluid": {"min": "2.25rem", "max": "4rem"}},
+        {"slug": "hand", "name": "Handwritten", "size": "1.5rem", "fluid": {"min": "1.25rem", "max": "1.625rem"}}
+      ]
+    },
+    "spacing": {
+      "units": ["px", "rem", "%"],
+      "spacingSizes": [
+        {"slug": "20", "name": "2XS", "size": "0.5rem"},
+        {"slug": "30", "name": "XS", "size": "0.75rem"},
+        {"slug": "40", "name": "S", "size": "1.25rem"},
+        {"slug": "50", "name": "M", "size": "2rem"},
+        {"slug": "60", "name": "L", "size": "3rem"},
+        {"slug": "70", "name": "XL", "size": "5rem"},
+        {"slug": "80", "name": "2XL", "size": "7rem"}
+      ]
+    },
+    "shadow": {
+      "presets": [
+        {"slug": "polaroid", "name": "Polaroid", "shadow": "0 1px 2px rgba(43,39,35,.18), 0 10px 22px -8px rgba(43,39,35,.28)"},
+        {"slug": "soft", "name": "Soft", "shadow": "0 1px 2px rgba(43,39,35,.08), 0 14px 30px -14px rgba(43,39,35,.3)"}
+      ]
+    },
+    "layout": {"contentSize": "46rem", "wideSize": "76rem"}
+  },
+  "styles": {
+    "color": {"background": "var(--wp--preset--color--base)", "text": "var(--wp--preset--color--contrast)"},
+    "typography": {"fontFamily": "var(--wp--preset--font-family--body)", "fontSize": "var(--wp--preset--font-size--medium)", "lineHeight": "1.65"},
+    "elements": {
+      "link": {"color": {"text": "var(--wp--preset--color--clay)"}},
+      "heading": {"typography": {"fontFamily": "var(--wp--preset--font-family--display)", "fontWeight": "400", "lineHeight": "1.12"}}
+    },
+    "blocks": {
+      "core/button": {"border": {"radius": "999px"}}
+    }
+  }
+}

@@ -1,0 +1,32 @@
+:root {
+  --wp--preset--color--base: #ffffff;
+  --wp--preset--color--contrast: #0b1530;
+  --wp--preset--color--navy: #0a1f44;
+  --wp--preset--color--navy-deep: #061330;
+  --wp--preset--color--optic: #d6f23a;
+  --wp--preset--color--court: #1d7a4a;
+  --wp--preset--color--mist: #eef2f8;
+  --wp--preset--color--line: #d3dbe8;
+  --wp--preset--color--muted: #4a5878;
+  --wp--preset--gradient--hero-fade: linear-gradient(100deg, rgba(6,19,48,.94) 0%, rgba(6,19,48,.78) 45%, rgba(6,19,48,.2) 100%);
+  --wp--preset--font-family--display: 'Barlow Condensed', 'Arial Narrow', Impact, sans-serif;
+  --wp--preset--font-family--body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --wp--preset--font-size--small: 0.875rem;
+  --wp--preset--font-size--medium: 1rem;
+  --wp--preset--font-size--large: clamp(1.125rem, calc(1.125rem + ((1vw - 0.2rem) * 1.2)), 1.375rem);
+  --wp--preset--font-size--x-large: clamp(1.75rem, calc(1.75rem + ((1vw - 0.2rem) * 1.2)), 2.5rem);
+  --wp--preset--font-size--xx-large: clamp(2.5rem, calc(2.5rem + ((1vw - 0.2rem) * 1.2)), 4.5rem);
+  --wp--preset--font-size--huge: clamp(3.5rem, calc(3.5rem + ((1vw - 0.2rem) * 1.2)), 7rem);
+  --wp--preset--spacing--20: 0.5rem;
+  --wp--preset--spacing--30: 0.75rem;
+  --wp--preset--spacing--40: 1rem;
+  --wp--preset--spacing--50: 1.5rem;
+  --wp--preset--spacing--60: 2rem;
+  --wp--preset--spacing--70: 3rem;
+  --wp--preset--spacing--80: 5rem;
+  --wp--preset--spacing--90: 7rem;
+  --wp--style--global--content-size: 760px;
+  --wp--style--global--wide-size: 1240px;
+  --wp--custom--radius: 6px;
+  --wp--custom--cut: 28px;
+}

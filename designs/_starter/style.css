@@ -1,0 +1,7 @@
+body{margin:0;font-family:var(--wp--preset--font-family--body);color:var(--wp--preset--color--contrast)}
+.wrap{max-width:var(--wp--style--global--wide-size);margin:0 auto;padding:0 var(--wp--preset--spacing--40)}
+.entry-content{max-width:var(--wp--style--global--content-size);margin:0 auto}
+.entry-content img{max-width:100%;height:auto}
+.wp-block-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0}
+.wp-block-gallery figure{margin:0}.wp-block-gallery img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.screen-reader-text{position:absolute;left:-9999px}

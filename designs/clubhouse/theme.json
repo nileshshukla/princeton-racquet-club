@@ -1,0 +1,60 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "palette": [
+        {"slug": "base", "name": "Ivory", "color": "#f7f2e7"},
+        {"slug": "paper", "name": "Paper", "color": "#fcfaf4"},
+        {"slug": "contrast", "name": "Ink", "color": "#1d2620"},
+        {"slug": "forest", "name": "Forest", "color": "#16341f"},
+        {"slug": "forest-deep", "name": "Forest deep", "color": "#0e2216"},
+        {"slug": "brass", "name": "Brass", "color": "#a8832f"},
+        {"slug": "brass-deep", "name": "Brass deep", "color": "#7a5c17"},
+        {"slug": "brass-light", "name": "Brass light", "color": "#d3b672"},
+        {"slug": "clay", "name": "Clay", "color": "#b2603f"},
+        {"slug": "stone", "name": "Stone", "color": "#58625b"},
+        {"slug": "line", "name": "Line", "color": "#d8cfba"}
+      ],
+      "gradients": [
+        {"slug": "forest-fade", "name": "Forest fade", "gradient": "linear-gradient(180deg, rgba(14,34,22,0.15) 0%, rgba(14,34,22,0.82) 100%)"}
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {"slug": "display", "name": "Cormorant Garamond", "fontFamily": "'Cormorant Garamond', 'Cormorant', Georgia, 'Times New Roman', serif"},
+        {"slug": "body", "name": "Jost", "fontFamily": "'Jost', 'Helvetica Neue', Arial, sans-serif"}
+      ],
+      "fontSizes": [
+        {"slug": "x-small", "name": "Label", "size": "0.75rem"},
+        {"slug": "small", "name": "Small", "size": "0.875rem"},
+        {"slug": "medium", "name": "Medium", "size": "1.0625rem"},
+        {"slug": "large", "name": "Large", "size": "1.375rem", "fluid": {"min": "1.2rem", "max": "1.5rem"}},
+        {"slug": "x-large", "name": "XL", "size": "2.25rem", "fluid": {"min": "1.9rem", "max": "2.75rem"}},
+        {"slug": "xx-large", "name": "XXL", "size": "3.75rem", "fluid": {"min": "2.6rem", "max": "4.75rem"}}
+      ]
+    },
+    "spacing": {
+      "spacingSizes": [
+        {"slug": "20", "name": "2XS", "size": "0.5rem"},
+        {"slug": "30", "name": "XS", "size": "0.75rem"},
+        {"slug": "40", "name": "S", "size": "1rem"},
+        {"slug": "50", "name": "M", "size": "1.75rem"},
+        {"slug": "60", "name": "L", "size": "2.75rem"},
+        {"slug": "70", "name": "XL", "size": "4rem"},
+        {"slug": "80", "name": "2XL", "size": "clamp(4rem, 9vw, 7.5rem)"}
+      ]
+    },
+    "layout": {"contentSize": "44rem", "wideSize": "78rem"}
+  },
+  "styles": {
+    "color": {"background": "var(--wp--preset--color--base)", "text": "var(--wp--preset--color--contrast)"},
+    "typography": {"fontFamily": "var(--wp--preset--font-family--body)", "fontSize": "var(--wp--preset--font-size--medium)", "lineHeight": "1.7"},
+    "elements": {
+      "link": {"color": {"text": "var(--wp--preset--color--forest)"}},
+      "heading": {"typography": {"fontFamily": "var(--wp--preset--font-family--display)", "fontWeight": "500", "lineHeight": "1.12"}},
+      "button": {"color": {"background": "var(--wp--preset--color--forest)", "text": "var(--wp--preset--color--base)"}, "border": {"radius": "0"}}
+    }
+  }
+}

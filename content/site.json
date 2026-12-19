@@ -1,0 +1,1257 @@
+{
+  "source": "https://www.princetonracquetclub.com",
+  "fetched": "2026-12-19",
+  "totals": {
+    "pages": 22,
+    "posts_on_live_site": 1350,
+    "media_on_live_site": 2570
+  },
+  "facts": {
+    "name": "Princeton Racquet Club",
+    "tagline": "and Tennis Network",
+    "short_name": "PRC",
+    "phone": "732-329-6200",
+    "email": "princetonracquetclub@gmail.com",
+    "email_tournaments": "prctournaments@gmail.com",
+    "address": {
+      "street": "Raymond Road",
+      "locality": "Princeton",
+      "region": "NJ",
+      "postal_code": "08540",
+      "note": "South Brunswick Township, off US Route 1",
+      "verify": true
+    },
+    "map_query": "Princeton Racquet Club, Raymond Road, Princeton, NJ",
+    "proprietors": [
+      "Colleen Cosgrove",
+      "Judith Davidson Vogt"
+    ],
+    "directors": [
+      {
+        "name": "Colleen Cosgrove",
+        "credentials": "USPTA/PTR"
+      },
+      {
+        "name": "Judith Davidson Vogt",
+        "credentials": "USPTA/PTR"
+      }
+    ],
+    "staff": {
+      "administration": [
+        "Doris Manahan"
+      ],
+      "facilities": [
+        "Maria Oliveira",
+        "Dennis Oliveira",
+        "Nelson Oliveira"
+      ],
+      "stringer": "JR",
+      "badminton_coach": "Coach Kul"
+    },
+    "courts": {
+      "indoor": {
+        "count": 6,
+        "surface": "Cushioned DecoTurf hard"
+      },
+      "outdoor_clay": {
+        "count": 6,
+        "surface": "Har-Tru clay"
+      },
+      "outdoor_hard": {
+        "count": 4,
+        "surface": "DecoTurf hard"
+      },
+      "pickleball_badminton": "Courts 1 (the Barn) and 2 are each lined for two pickleball / badminton courts"
+    },
+    "seasons": {
+      "indoor": "September to May",
+      "outdoor": "April to October"
+    },
+    "hours": [
+      {
+        "label": "Indoor, weekdays",
+        "value": "6:30 am to 11:00 pm"
+      },
+      {
+        "label": "Indoor, weekends",
+        "value": "6:30 am to 10:00 pm"
+      },
+      {
+        "label": "Outdoor, daily",
+        "value": "6:30 am to dusk"
+      }
+    ],
+    "membership": {
+      "basic": "Everyone who plays at PRC is automatically a Member (free) with a CourtReserve account.",
+      "premier": [
+        {
+          "label": "Adult",
+          "price": "$60"
+        },
+        {
+          "label": "Junior",
+          "price": "$45"
+        },
+        {
+          "label": "Family",
+          "price": "$110"
+        }
+      ],
+      "premier_note": "Premier Members get discounts on court time, lessons, events and the Pro Shop, plus earlier booking. Prices include tax."
+    },
+    "award": "USTA Outstanding Facility Award",
+    "sustainability": "Solar array completed March 2012",
+    "booking": {
+      "portal": "https://app.courtreserve.com/Online/Portal/Index/5872",
+      "register": "https://app.courtreserve.com/Online/Portal/Index/5872",
+      "label": "CourtReserve"
+    }
+  },
+  "logo": "media/2016/01/PRC-Logo-1.png",
+  "hero_images": [
+    "media/2016/01/aerial-view-of-PRC-facilities-1.jpg",
+    "media/2016/01/entry_lobby_jpg-e1453929038629.jpg",
+    "media/2016/01/IMG_6371-e1453929208738.jpg",
+    "media/2016/01/IMG_6374.jpg"
+  ],
+  "nav": [
+    {
+      "title": "About us",
+      "path": "/about-us/",
+      "children": [
+        {
+          "title": "Facilities and Features",
+          "path": "/about-us/facilities-and-features/",
+          "children": [
+            {
+              "title": "Indoor Complex",
+              "path": "/about-us/facilities-and-features/indoor-complex/",
+              "children": []
+            },
+            {
+              "title": "Outdoor Complex",
+              "path": "/about-us/facilities-and-features/outdoor-complex/",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tennis Network",
+      "path": "/tennis-network/",
+      "children": [
+        {
+          "title": "Adult Programs",
+          "path": "/tennis-network/adult-programs/",
+          "children": [
+            {
+              "title": "Adult  Spring  Programs",
+              "path": "/tennis-network/adult-programs/adult-fall-and-winter-schedule/",
+              "children": []
+            },
+            {
+              "title": "Adult Fall Programs",
+              "path": "/tennis-network/adult-programs/adult-fall-instructional-programs/",
+              "children": []
+            },
+            {
+              "title": "Adult Leagues and Tournaments",
+              "path": "/tennis-network/adult-programs/adult-leagues-and-tournaments/",
+              "children": []
+            },
+            {
+              "title": "Adult Summer Instructional Programs",
+              "path": "/tennis-network/adult-programs/adult-summer-instructional-programs/",
+              "children": []
+            },
+            {
+              "title": "Adult Winter Instructional Programs",
+              "path": "/tennis-network/adult-programs/adult-winter-instructional-programs/",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Junior Programs",
+          "path": "/tennis-network/junior-programs/",
+          "children": [
+            {
+              "title": "Junior Fall Schedule – Starts September 8th",
+              "path": "/tennis-network/junior-programs/junior-fall-schedule/",
+              "children": []
+            },
+            {
+              "title": "Junior Spring Schedule",
+              "path": "/tennis-network/junior-programs/junior-fall-and-winter-schedule/",
+              "children": []
+            },
+            {
+              "title": "Junior Summer Schedule",
+              "path": "/tennis-network/junior-programs/junior-summer-schedule/",
+              "children": []
+            },
+            {
+              "title": "Junior Tournaments",
+              "path": "/tennis-network/junior-programs/junior-tournaments/",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Summer Tennis Camp 2026 – Registration is Now Open",
+          "path": "/tennis-network/summer-tennis-camps/",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Pickleball",
+      "path": "/pickleball/",
+      "children": []
+    },
+    {
+      "title": "Badminton",
+      "path": "/badminton/",
+      "children": []
+    },
+    {
+      "title": "Pro Shop at PRC",
+      "path": "/pro-shop/",
+      "children": []
+    }
+  ],
+  "categories": [
+    {
+      "id": 2,
+      "slug": "adult",
+      "name": "Adult",
+      "count": 780
+    },
+    {
+      "id": 7,
+      "slug": "news",
+      "name": "News",
+      "count": 756
+    },
+    {
+      "id": 5,
+      "slug": "leagues",
+      "name": "Leagues",
+      "count": 442
+    },
+    {
+      "id": 4,
+      "slug": "juniors",
+      "name": "Junior",
+      "count": 415
+    },
+    {
+      "id": 8,
+      "slug": "social",
+      "name": "Social",
+      "count": 343
+    },
+    {
+      "id": 10,
+      "slug": "usta",
+      "name": "USTA",
+      "count": 289
+    },
+    {
+      "id": 6,
+      "slug": "match-play",
+      "name": "Match Play & Fed Cup",
+      "count": 182
+    },
+    {
+      "id": 3,
+      "slug": "events",
+      "name": "Events",
+      "count": 163
+    },
+    {
+      "id": 1,
+      "slug": "uncategorized",
+      "name": "Uncategorized",
+      "count": 119
+    },
+    {
+      "id": 9,
+      "slug": "tips",
+      "name": "Tips",
+      "count": 113
+    },
+    {
+      "id": 243,
+      "slug": "pickleball",
+      "name": "Pickleball",
+      "count": 56
+    },
+    {
+      "id": 215,
+      "slug": "tournaments",
+      "name": "Tournaments",
+      "count": 44
+    },
+    {
+      "id": 171,
+      "slug": "princeton-racquet-club",
+      "name": "Princeton Racquet Club",
+      "count": 20
+    },
+    {
+      "id": 410,
+      "slug": "badminton",
+      "name": "Badminton",
+      "count": 15
+    },
+    {
+      "id": 384,
+      "slug": "universal-tennis-rating-utr",
+      "name": "Universal Tennis Rating (UTR)",
+      "count": 1
+    }
+  ],
+  "pages": [
+    {
+      "id": 6768,
+      "slug": "badminton",
+      "path": "/badminton/",
+      "parent": 0,
+      "title": "Badminton",
+      "modified": "2025-07-25T20:21:01",
+      "content": "<figure class=\"wp-block-gallery has-nested-images columns-3 is-cropped\"><figure class=\"wp-block-image size-large\"><img alt=\"Ready for a Good Shot\" decoding=\"async\" height=\"480\" loading=\"lazy\" src=\"{{media}}/2021/10/IMG_2217-rotated.jpg\" width=\"640\"/><figcaption class=\"wp-element-caption\">Ready for a Good Shot</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Ladies Badminton\" decoding=\"async\" height=\"480\" loading=\"lazy\" src=\"{{media}}/2021/10/IMG_9982-rotated.jpg\" width=\"640\"/><figcaption class=\"wp-element-caption\">Ladies Badminton</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Two Matches at a time\" decoding=\"async\" height=\"480\" loading=\"lazy\" src=\"{{media}}/2021/10/IMG_9983-rotated.jpg\" width=\"640\"/><figcaption class=\"wp-element-caption\">Two Matches at a time</figcaption></figure></figure>\n<p>Badminton is very popular at PRC.    Both Court 1, fondly referred to as “the barn”,  and Court 2 are private courts and have two lined badminton/pickleball courts.     Our badminton players can join a group, organize their own group on one or two courts, or take lessons.  Coach Kul is a certified badminton coach and has worked with many of the top junior and adult players.  He is available for privates and group lessons.</p>\n<p><strong><em>Seasonal Court Time and Open Time</em></strong></p>\n<p><em>Courts for Badminton/Pickleball can be reserved for a seasonal contract or as open time.    Minimum Rental Period is 90 Minutes.   Reserve Court 1 or Court 2 (court 1 has higher ceilings).     Max 10 players per tennis court.     For Open Time rates, Premier Members add $2/hour and Members add $4 hour.  Contact Doris for availability of seasonal courts.  </em></p>\n<p>Badminton poles are provided.   Players reserving courts are responsible to provide their own nets and shuttles and to return the poles to the proper place.</p>\n\n<figure class=\"wp-block-table\"><table>\n<tbody>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table></figure>\n\n<p>Membership is not Required</p>",
+      "excerpt": "Ready for a Good Shot Ladies Badminton Two Matches at a time Badminton is very popular at PRC. Both Court 1, fondly referred to as “the barn”, and Court 2 are private courts and have two lined badminton/pickleball courts. Our badminton…",
+      "featured_image": "media/2021/10/IMG_2217-rotated.jpg",
+      "images": [
+        "media/2021/10/IMG_2217-rotated.jpg",
+        "media/2021/10/IMG_9982-rotated.jpg",
+        "media/2021/10/IMG_9983-rotated.jpg"
+      ]
+    },
+    {
+      "id": 6145,
+      "slug": "co-vid-19-guidelines",
+      "path": "/co-vid-19-guidelines/",
+      "parent": 0,
+      "title": "CO-VID 19 Guidelines",
+      "modified": "2022-05-04T19:43:25",
+      "content": "<p>Effective 2/21/22  The indoor mask mandate in South Brunswick has been lifted.  We are so happy to open our lobbies.  Unvaccinated people and people who have been exposed to CoVID should wear masks.</p>\n<p>Princeton Racquet Club reopened on May 22, 2020 for outdoor play and on June 22 for indoor play.  The club has implemented Phases to Reopening, using guidelines recommended from the CDC, State of New Jersey and tennis industry.  We have created policies regarding masks and social distancing,  installed equipment such as exhaust fans, portable hand washing stations and plexiglass partitions, redesigned instructional and competitive programs, entrance/exit patterns, and adopted CourtReserve, a online registration platform for court and program reservations, without transactions at the front desk.</p>\n<p>The latest <a href=\"https://docs.google.com/document/d/1zjaBQbFVlAgpPRxQ2jzkSeXv2tlKc6YWdhOA0NAA5RQ/edit?usp=sharing\" rel=\"noopener\">PRC CoVID Guidelines </a> have been revised effective 9/7/21.   Thanks for your cooperation in providing a fun and safe tennis experience for everyone.  All players are required to create an account on <a href=\"https://app.courtreserve.com/Online/Portal/Index/5872\" rel=\"noopener\">CourtReserve</a> and sign a <a href=\"https://drive.google.com/file/d/1fPUqz7zCAMQzKFRjUkwyXg2zyOju1b_Q/view?usp=sharing\" rel=\"noopener\">PRC Waiver Form</a> prior to play.  The tennis clubhouse is open with limited occupancy:  PRC front desk, pro shop and restrooms.  Masks are no longer required outside (optional) but are required inside the tennis clubhouse.  Players and students should check in at the front desk prior to going to the main courts. Showers and towels are not available.</p>\n<p>The traffic pattern for the main courts remains in effect which was implemented to assist with social distancing and safety.  All players and students can continue to enter the main courts from the left side of the courts and leave the courts through the outside exit door behind court 4 or through the lobby.   We appreciate your help and cooperation.    Please maintain social distancing (at least 6′) at all times.</p>\n<figure class=\"wp-block-gallery has-nested-images columns-3 is-cropped\"><figure class=\"wp-block-image size-large\"><img alt=\"New Exit from indoor courts located behind court 4\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2020/10/IMG_6667.jpg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">New Exit from indoor courts located behind court 4</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Exit with Portable Hand Washing Station\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2020/10/IMG_6652.jpg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Exit with Portable Hand Washing Station</figcaption></figure></figure>\n<p>PRC is pleased to announce that several exhaust fans have been installed to increase ventilation on the indoor courts.  The “barn” (court 1), in addition to the side outside doors, has a large fan behind the court.  A new fan was added at the end of Court 2, in addition to the existing side fan.  On the main courts, a new fan was installed between Courts 3 and 4, which complements the two existing fans adjacent to Court 6.  The fans may add a bit of noise to the courts, so be sure to say the score loudly.   The courts may be a little cooler with the additional ventilation and use of the exit door,   Please dress accordingly.  Thanks to Den and Nelson for their help in making the club a safer place to enjoy tennis.</p>\n<figure class=\"wp-block-gallery has-nested-images columns-3 is-cropped\"><figure class=\"wp-block-image size-large\"><img alt=\"Indoor Court 2 with with 2 exhaust fans\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2020/10/IMG_6666.jpg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Indoor Court 2 with with 2 exhaust fans</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Exhaust fan between court 3 and 4\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2020/10/IMG_6655.jpg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Exhaust fan between court 3 and 4</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Exhaust fans adjacent on Court 6\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2020/10/IMG_6654.jpg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Exhaust fans adjacent on Court 6</figcaption></figure></figure>\n<p>Please do not hesitate to contact us with any questions or comments.  Let’s work together so we can play together safely.</p>",
+      "excerpt": "Effective 2/21/22 The indoor mask mandate in South Brunswick has been lifted. We are so happy to open our lobbies. Unvaccinated people and people who have been exposed to CoVID should wear masks. Princeton Racquet Club reopened on May 22,…",
+      "featured_image": "media/2020/10/IMG_6667.jpg",
+      "images": [
+        "media/2020/10/IMG_6667.jpg",
+        "media/2020/10/IMG_6652.jpg",
+        "media/2020/10/IMG_6666.jpg",
+        "media/2020/10/IMG_6655.jpg",
+        "media/2020/10/IMG_6654.jpg"
+      ]
+    },
+    {
+      "id": 2099,
+      "slug": "junior-winter-schedule",
+      "path": "/junior-winter-schedule/",
+      "parent": 0,
+      "title": "Junior Winter Session",
+      "modified": "2026-12-06T10:21:50",
+      "content": "<h2><strong>Winter  2027 Session:  January 4- mid April</strong></h2>\n\n<figure class=\"wp-block-gallery has-nested-images columns-3 is-cropped\"><figure class=\"wp-block-image size-large\"><img alt=\"Sunday night Clinic\" decoding=\"async\" height=\"1355\" loading=\"lazy\" src=\"{{media}}/2019/11/IMG_0432-e1573057395698.jpg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Sunday night Clinic</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"10 and under track\" decoding=\"async\" height=\"1600\" loading=\"lazy\" src=\"{{media}}/2016/11/IMG_1075.jpg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">10 and under track</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Coach JR demonstrates\" decoding=\"async\" height=\"360\" loading=\"lazy\" src=\"{{media}}/2017/02/IMG_3756.jpg\" width=\"427\"/><figcaption class=\"wp-element-caption\">Coach JR demonstrates</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Competitive Mini Camp\" decoding=\"async\" height=\"339\" loading=\"lazy\" src=\"{{media}}/2017/02/IMG_3755-e1511308259742.jpg\" width=\"560\"/><figcaption class=\"wp-element-caption\">Competitive Mini Camp</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Coach Kaptan and Campers\" decoding=\"async\" height=\"417\" loading=\"lazy\" src=\"{{media}}/2016/11/IMG_1228.jpg\" width=\"417\"/><figcaption class=\"wp-element-caption\">Coach Kaptan and Campers</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Selfies with Coach Kaptan\" decoding=\"async\" height=\"1024\" loading=\"lazy\" src=\"{{media}}/2019/11/IMG_9330.jpg\" width=\"768\"/><figcaption class=\"wp-element-caption\">Selfies with Coach Kaptan</figcaption></figure></figure>\n<p>Winter session starts January 4th.   Registration is now open.</p>\n<p>Private and group lessons available.</p>\n<p>Click <a href=\"https://drive.google.com/file/d/1vyo3Wt_wuR7oecHNAUE4jKQP6qWUty4M/view?usp=sharing\" rel=\"noopener\">here</a> to visit our current Winter 2027 Schedule for lessons and clinics</p>\n<p>Click <a href=\"https://drive.google.com/file/d/16LoCBu2EJswCuwY2a5Y_VxFSHfuf6RZa/view?usp=drive_link\" rel=\"noopener\">here</a> to view information regarding <strong>Holiday Junior Camp and Match Plays</strong></p>",
+      "excerpt": "Winter 2027 Session: January 4- mid April Sunday night Clinic 10 and under track Coach JR demonstrates Competitive Mini Camp Coach Kaptan and Campers Selfies with Coach Kaptan Winter session starts January 4th. Registration is now open.…",
+      "featured_image": "media/2019/11/IMG_0432-e1573057395698.jpg",
+      "images": [
+        "media/2019/11/IMG_0432-e1573057395698.jpg",
+        "media/2016/11/IMG_1075.jpg",
+        "media/2017/02/IMG_3756.jpg",
+        "media/2017/02/IMG_3755-e1511308259742.jpg",
+        "media/2016/11/IMG_1228.jpg",
+        "media/2019/11/IMG_9330.jpg"
+      ]
+    },
+    {
+      "id": 2089,
+      "slug": "adult-winter-instructional-programs",
+      "path": "/tennis-network/adult-programs/adult-winter-instructional-programs/",
+      "parent": 38,
+      "title": "Adult Winter Instructional Programs",
+      "modified": "2026-12-06T10:16:05",
+      "content": "<h3>2027 Winter Session January 4 – mid April</h3>\n\n<figure class=\"wp-block-gallery has-nested-images columns-3 is-cropped\"><figure class=\"wp-block-image size-large\"><img alt=\"Beginner clinic\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2016/08/IMG_6719.jpg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Beginner Adult Clinics</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Private lessons\" decoding=\"async\" height=\"1697\" loading=\"lazy\" src=\"{{media}}/2016/08/IMG_3365-e1478925430649.jpg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Private lessons</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Singles Clinics: Judy, Roxy, Deb, Sonya, Zulaida, Pat and Kathy\" decoding=\"async\" height=\"480\" loading=\"lazy\" src=\"{{media}}/2017/02/IMG_3799.jpg\" width=\"640\"/><figcaption class=\"wp-element-caption\">Singles Clinics: Judy, Roxy, Deb, Sonya, Zulaida, Pat and Kathy</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Game Drills:  Holly, Mary, Jim, Steve, Ester, Rusty, Monica, Lou and Mansour\" decoding=\"async\" height=\"1199\" loading=\"lazy\" src=\"{{media}}/2016/12/IMG_1652.jpg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Game Drills:  Holly, Mary, Jim, Steve, Ester, Rusty, Monica, Lou and Mansour</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Eye Training:  Donna, Rana, Linda and Susan focused!\" decoding=\"async\" height=\"364\" loading=\"lazy\" src=\"{{media}}/2017/03/FullSizeRender-1.jpg\" width=\"640\"/><figcaption class=\"wp-element-caption\">Eye Training:  Donna, Rana, Linda and Susan focused!</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Doubles Match Plays\" decoding=\"async\" height=\"419\" loading=\"lazy\" src=\"{{media}}/2017/09/IMG_5570.jpg\" width=\"560\"/><figcaption class=\"wp-element-caption\">Doubles Match Plays</figcaption></figure></figure>\n<p>Winter session starts January 4th.  Students currently enrolled in the fall session who wish to enroll in the same class (level/day/time) for the winter session can register November 1-14th.  Priority registration must be done through the front desk.  Open registration will begin on November 15th for new students and students who would like to change classes.  Registration  available through the front desk and online.</p>\n<p>Click <a href=\"https://drive.google.com/file/d/1I1lPbRgogZ35cG7ac599MqARFWejToiy/view?usp=sharing\" rel=\"noopener\">here</a> to view our Adult Winter 2027 Instructional Schedule</p>\n<p>Click <a href=\"https://docs.google.com/document/d/1lJmfCqDU_fSb0mWLfMJGZwDvZ8i66ik3Qo03C4zqDX4/edit?usp=sharing\" rel=\"noopener\">here</a> to view our  Adult Indoor Competitive League Schedule</p>\n<p>Click <a href=\"https://drive.google.com/file/d/1x3wxpjpNjUbbtGTVMy1PndLviqX9uzSf/view?usp=sharing\" rel=\"noopener\">here</a> to view Holiday Hours and Activiites and <a href=\"https://drive.google.com/file/d/16LoCBu2EJswCuwY2a5Y_VxFSHfuf6RZa/view?usp=sharing\" rel=\"noopener\">Holiday Adult Mini Camps</a>.</p>",
+      "excerpt": "2027 Winter Session January 4 – mid April Beginner Adult Clinics Private lessons Singles Clinics: Judy, Roxy, Deb, Sonya, Zulaida, Pat and Kathy Game Drills: Holly, Mary, Jim, Steve, Ester, Rusty, Monica, Lou and Mansour Eye Training:…",
+      "featured_image": "media/2016/08/IMG_6719.jpg",
+      "images": [
+        "media/2016/08/IMG_6719.jpg",
+        "media/2016/08/IMG_3365-e1478925430649.jpg",
+        "media/2017/02/IMG_3799.jpg",
+        "media/2016/12/IMG_1652.jpg",
+        "media/2017/03/FullSizeRender-1.jpg",
+        "media/2017/09/IMG_5570.jpg"
+      ]
+    },
+    {
+      "id": 1768,
+      "slug": "pickleball",
+      "path": "/pickleball/",
+      "parent": 0,
+      "title": "Pickleball",
+      "modified": "2026-04-29T05:42:54",
+      "content": "<figure class=\"wp-block-gallery has-nested-images columns-3 is-cropped\"><figure class=\"wp-block-image size-large\"><img alt=\"Tuesday Supervised Men’s Play\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2026/04/IMG_3621-scaled.jpg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Tuesday Supervised Men’s Play</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Tuesday’s Supervised Women\" decoding=\"async\" height=\"1130\" loading=\"lazy\" src=\"{{media}}/2026/04/IMG_3620.jpg\" width=\"1284\"/><figcaption class=\"wp-element-caption\">Tuesday’s Supervised Women</figcaption></figure></figure>\n<h2><b> Pickleball is available through Open Play, Supervised Play and Court Rentals. </b></h2>\n<p>PRC is excited to offer Pickleball,  the fastest growing sport in America.  Pickleball combines many elements of tennis, badminton and ping pong.  It can be played by all ages and skill levels.  Court 1, fondly referred to as “the barn”,  and court 2 have two lined pickleball courts on the tennis courts.</p>\n<p>Our pickleball players can join a group, organize their own group on one or two courts, or take lessons.</p>\n<p><b>PRC will no longer use Meetup for sign ups.  All players must have an account on CourtReserve.  Membership is not required</b><strong>.</strong><b> All players will be considered Member – free.  Register for a Premier Membership ($60/year) and receive discounts on </b><strong>court time</strong><b>, plays, pro shop, etc</b><strong>.</strong></p>\n<p><b>Go to:  <a href=\"{{base}}/\">www.princetonracquetclub.com</a>, click the Blue Button:  “Register here…  Create or login to your account on CourtReserve.  Joining as a Premier Member will offer benefits such as early registration, discounts on court time, lessons, etc. and is optional. </b> Sign the <a href=\"https://drive.google.com/file/d/1fPUqz7zCAMQzKFRjUkwyXg2zyOju1b_Q/view?usp=sharing\" rel=\"noopener\">PRC Waiver Form</a>.</p>\n<p><strong>Supervised Play (Beginner – Advanced)    $18 PM $21 M</strong></p>\n<p>Players will be supervised and assisted with rotations, rules, scoring and tips.</p>\n<p>Tuesday, Thursday and Fridays 9:30-11:00 am; Friday 6:30-8:00 pm, Saturday 4:00-5:30 pm</p>\n<p><b>Open Play! (Advanced Beginners – Advanced Players)  $10 PM $13 M </b></p>\n<p>Bring your paddle and ball players will form their own matches and rotate</p>\n<p>Friday 11:00-12:30 pm; Friday 8:00-9:30 pm; Saturday 5:30-7:00 pm, Sunday 6:30-8:00 pm</p>",
+      "excerpt": "Tuesday Supervised Men’s Play Tuesday’s Supervised Women Pickleball is available through Open Play, Supervised Play and Court Rentals. PRC is excited to offer Pickleball, the fastest growing sport in America. Pickleball combines many…",
+      "featured_image": "media/2017/10/img_5842.jpg",
+      "images": [
+        "media/2026/04/IMG_3621-scaled.jpg",
+        "media/2026/04/IMG_3620.jpg"
+      ]
+    },
+    {
+      "id": 1601,
+      "slug": "adult-fall-instructional-programs",
+      "path": "/tennis-network/adult-programs/adult-fall-instructional-programs/",
+      "parent": 38,
+      "title": "Adult Fall Programs",
+      "modified": "2026-08-28T07:16:26",
+      "content": "<h3>Fall  Session:    September 8 – December 21, 2026</h3>\n<figure class=\"wp-block-gallery has-nested-images columns-3 is-cropped\"><figure class=\"wp-block-image size-large\"><img alt=\"Singles Match Play\" decoding=\"async\" height=\"480\" loading=\"lazy\" src=\"{{media}}/2020/10/IMG_6336-e1602454629887.jpg\" width=\"640\"/><figcaption class=\"wp-element-caption\">Singles Match Play</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Fall lessons\" decoding=\"async\" height=\"497\" loading=\"lazy\" src=\"{{media}}/2020/10/IMG_9137.jpg\" width=\"424\"/><figcaption class=\"wp-element-caption\">Fall lessons</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Doubles Match Play (Denise, Diane, Robin and Barb)\" decoding=\"async\" height=\"603\" loading=\"lazy\" src=\"{{media}}/2020/09/IMG_7840.jpg\" width=\"640\"/><figcaption class=\"wp-element-caption\">Doubles Match Play (Denise, Diane, Robin and Barb)</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"USTA 3.5 40 and over\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2020/10/IMG_6610.jpg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">USTA 3.5 40 and over</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Coach MaryBeth with Beginner Clinic\" decoding=\"async\" height=\"1034\" loading=\"lazy\" src=\"{{media}}/2020/09/img_6592.jpg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Coach MaryBeth with Beginner Clinic</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"USTA 3.5 Jersey Slammers before a match\" decoding=\"async\" height=\"480\" loading=\"lazy\" src=\"{{media}}/2020/10/IMG_6811-e1602454641611.jpg\" width=\"640\"/><figcaption class=\"wp-element-caption\">USTA 3.5 Jersey Slammers before a match</figcaption></figure></figure>\n<p>Registration begins August 1st.  Don’t forget to renew your Premier Membership to receive the discount for clinics, court time, pro shop, etc.</p>\n<p>Click <a href=\"https://drive.google.com/file/d/1xPLGeUG2_iJvUqD5nXV9zigbqDEDGoqh/view?usp=sharing\" rel=\"noopener\">here</a> to view our latest Adult Fall  Schedule (revised 8/28 – check new times and additional clinics)</p>\n<p>Click <a href=\"https://docs.google.com/document/d/1lJmfCqDU_fSb0mWLfMJGZwDvZ8i66ik3Qo03C4zqDX4/edit?usp=sharing\" rel=\"noopener\">here</a> to view our Adult Fall Competitive League Schedule</p>",
+      "excerpt": "Fall Session: September 8 – December 21, 2026 Singles Match Play Fall lessons Doubles Match Play (Denise, Diane, Robin and Barb) USTA 3.5 40 and over Coach MaryBeth with Beginner Clinic USTA 3.5 Jersey Slammers before a match Registration…",
+      "featured_image": "media/2020/10/IMG_6336-e1602454629887.jpg",
+      "images": [
+        "media/2020/10/IMG_6336-e1602454629887.jpg",
+        "media/2020/10/IMG_9137.jpg",
+        "media/2020/09/IMG_7840.jpg",
+        "media/2020/10/IMG_6610.jpg",
+        "media/2020/09/img_6592.jpg",
+        "media/2020/10/IMG_6811-e1602454641611.jpg"
+      ]
+    },
+    {
+      "id": 1157,
+      "slug": "junior-fall-schedule",
+      "path": "/tennis-network/junior-programs/junior-fall-schedule/",
+      "parent": 111,
+      "title": "Junior Fall Schedule – Starts September 8th",
+      "modified": "2026-09-03T07:27:31",
+      "content": "<figure class=\"wp-block-gallery has-nested-images columns-3 is-cropped\"><figure class=\"wp-block-image size-large\"><img alt=\"10 and under at Princeton Racquet Club\" decoding=\"async\" height=\"256\" loading=\"lazy\" src=\"{{media}}/2016/01/IMG_6371-e1453929208738.jpg\" width=\"263\"/><figcaption class=\"wp-element-caption\">Fun with 10 and under Tennis</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"10 and under Ct 2 teaching court\" decoding=\"async\" height=\"320\" loading=\"lazy\" src=\"{{media}}/2016/01/10-and-under-Ct-2-teaching-court.jpg\" width=\"640\"/><figcaption class=\"wp-element-caption\">10 and under lesson</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Invitational Pres Day Camp\" decoding=\"async\" height=\"318\" loading=\"lazy\" src=\"{{media}}/2017/02/IMG_3755-2-e1511311025197.jpg\" width=\"544\"/><figcaption class=\"wp-element-caption\">Invitational Pres Day Camp</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Coach Kaptan clowning around\" decoding=\"async\" height=\"369\" loading=\"lazy\" src=\"{{media}}/2017/02/IMG_3749-e1511311054795.jpg\" width=\"406\"/><figcaption class=\"wp-element-caption\">Coach Kaptan clowning around</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Campers tune up proper technique for bh volley\" decoding=\"async\" height=\"315\" loading=\"lazy\" src=\"{{media}}/2017/07/Yahle-e1511311090869.jpg\" width=\"485\"/><figcaption class=\"wp-element-caption\">Campers tune up proper technique for bh volley</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Coach JR demonstrates\" decoding=\"async\" height=\"360\" loading=\"lazy\" src=\"{{media}}/2017/02/IMG_3756.jpg\" width=\"427\"/><figcaption class=\"wp-element-caption\">Coach JR demonstrates</figcaption></figure></figure>\n<p><strong>Fall Session:  September 8 – December 21, 2026</strong></p>\n<p><em>Registration begins on August 1st.  Renew your premier membership first to receive discounts.</em></p>\n<p> Private and group lessons available. Rates and descriptions are below.</p>\n<p>Click <a href=\"https://drive.google.com/file/d/1HKjT_pphbpW0ZKSMwyZBMcCRDTD7JRWF/view?usp=sharing\" rel=\"noopener\">here</a> to view the latest Junior Fall 2026 Schedule for lessons and clinics – revised 8/28 – new clinics and programs!</p>",
+      "excerpt": "Fun with 10 and under Tennis 10 and under lesson Invitational Pres Day Camp Coach Kaptan clowning around Campers tune up proper technique for bh volley Coach JR demonstrates Fall Session: September 8 – December 21, 2026 Registration…",
+      "featured_image": "media/2016/01/IMG_6371-e1453929208738.jpg",
+      "images": [
+        "media/2016/01/IMG_6371-e1453929208738.jpg",
+        "media/2016/01/10-and-under-Ct-2-teaching-court.jpg",
+        "media/2017/02/IMG_3755-2-e1511311025197.jpg",
+        "media/2017/02/IMG_3749-e1511311054795.jpg",
+        "media/2017/07/Yahle-e1511311090869.jpg",
+        "media/2017/02/IMG_3756.jpg"
+      ]
+    },
+    {
+      "id": 1123,
+      "slug": "junior-summer-schedule",
+      "path": "/tennis-network/junior-programs/junior-summer-schedule/",
+      "parent": 111,
+      "title": "Junior Summer Schedule",
+      "modified": "2026-05-17T18:04:21",
+      "content": "<figure class=\"wp-block-gallery has-nested-images columns-3 is-cropped\"><figure class=\"wp-block-image size-large\"><img alt=\"Coach JR demonstrates\" decoding=\"async\" height=\"360\" loading=\"lazy\" src=\"{{media}}/2017/02/IMG_3756.jpg\" width=\"427\"/><figcaption class=\"wp-element-caption\">Coach JR demonstrates</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Competitive Mini Camp\" decoding=\"async\" height=\"339\" loading=\"lazy\" src=\"{{media}}/2017/02/IMG_3755-e1511308259742.jpg\" width=\"560\"/><figcaption class=\"wp-element-caption\">Competitive Mini Camp</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Coach Kaptan directing agility drills\" decoding=\"async\" height=\"214\" loading=\"lazy\" src=\"{{media}}/2017/02/IMG_3740.jpg\" width=\"320\"/><figcaption class=\"wp-element-caption\">Coach Kaptan directing agility drills</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"10 and under track\" decoding=\"async\" height=\"1600\" loading=\"lazy\" src=\"{{media}}/2016/11/IMG_1075.jpg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">10 and under track</figcaption></figure></figure>\n<p><strong>2026 Summer Session:  June 13 –  August 23</strong></p>\n<p><strong>Make Up Week:  August 24-30</strong></p>\n<p>Click <a href=\"https://drive.google.com/file/d/1q4mdfRoexE_Az7D4HSTDxxKqlFxQRI9G/view?usp=sharing\" rel=\"noopener\">here</a>  to view our latest Summer Junior Schedule for lessons and clinics –</p>\n<p>Registration begins May 15th.</p>\n<p>Check out <a href=\"https://drive.google.com/file/d/1yNj97NaZe_fhkSE9FBTODU7KIy4r6HTa/view?usp=sharing\" rel=\"noopener\">Summer Camp</a> and USTA Junior Tournament information on our other pages</p>",
+      "excerpt": "Coach JR demonstrates Competitive Mini Camp Coach Kaptan directing agility drills 10 and under track 2026 Summer Session: June 13 – August 23 Make Up Week: August 24-30 Click here to view our latest Summer Junior Schedule for lessons and…",
+      "featured_image": "media/2017/02/IMG_3756.jpg",
+      "images": [
+        "media/2017/02/IMG_3756.jpg",
+        "media/2017/02/IMG_3755-e1511308259742.jpg",
+        "media/2017/02/IMG_3740.jpg",
+        "media/2016/11/IMG_1075.jpg"
+      ]
+    },
+    {
+      "id": 752,
+      "slug": "adult-summer-instructional-programs",
+      "path": "/tennis-network/adult-programs/adult-summer-instructional-programs/",
+      "parent": 38,
+      "title": "Adult Summer Instructional Programs",
+      "modified": "2026-05-17T18:01:19",
+      "content": "<h3>2026 Session:  June 22- August 23</h3>\n<figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2023/06/img_5175.jpg\" width=\"1600\"/></figure>\n<p>Click <a href=\"https://drive.google.com/file/d/1SgLy4Qv6dXPYKgtr84H2bQsNR3ENIv1D/view?usp=sharing\" rel=\"noopener\">here</a> to view our Current Summer Adult  Schedule from the Summer 2026.  Group lessons will be limited to 3-6 players.</p>\n<p>Registration begins May 15th.</p>\n<figure class=\"wp-block-gallery has-nested-images columns-3 is-cropped\"><figure class=\"wp-block-image size-large\"><img alt=\"Game Drills\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2021/06/img_9137-scaled.jpg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Game Drills</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2023/10/Knights-Nationals-scaled.jpg\" width=\"1600\"/></figure><figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"576\" loading=\"lazy\" src=\"{{media}}/2023/08/image_6483441.jpg\" width=\"1024\"/></figure><figure class=\"wp-block-image size-large\"><img alt=\"Mansour and Kathy K\" decoding=\"async\" height=\"2133\" loading=\"lazy\" src=\"{{media}}/2016/04/IMG_3365.jpg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Kathy K adding some topspin with Coach Mansour</figcaption></figure></figure>",
+      "excerpt": "2026 Session: June 22- August 23 Click here to view our Current Summer Adult Schedule from the Summer 2026. Group lessons will be limited to 3-6 players. Registration begins May 15th. Game Drills Kathy K adding some topspin with Coach…",
+      "featured_image": "media/2017/06/IMG_7188.jpg",
+      "images": [
+        "media/2023/06/img_5175.jpg",
+        "media/2021/06/img_9137-scaled.jpg",
+        "media/2023/10/Knights-Nationals-scaled.jpg",
+        "media/2023/08/image_6483441.jpg",
+        "media/2016/04/IMG_3365.jpg"
+      ]
+    },
+    {
+      "id": 383,
+      "slug": "pro-shop",
+      "path": "/pro-shop/",
+      "parent": 0,
+      "title": "Pro Shop at PRC",
+      "modified": "2023-08-01T20:11:13",
+      "content": "<figure class=\"wp-block-gallery has-nested-images columns-3 is-cropped\"><figure class=\"wp-block-image size-large\"><img alt=\"Pro shop at Princeton Racquet Club\" decoding=\"async\" height=\"480\" loading=\"lazy\" src=\"{{media}}/2016/01/Pro-shop-racquets.jpg\" width=\"640\"/><figcaption class=\"wp-element-caption\">Prince and Babolat Racquets at the Princeton Racquet Shop</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Pro Shop at Princeton Racquet Club\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2016/01/IMG_4593.jpg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Pro Shop at Princeton Racquet Club</figcaption></figure></figure>\n<p>The Pro Shop at Princeton Racquet Club is a full service pro shop, stocked with racquets, footwear, grips and accessories, clothing and bags.   The latest Babolat and Prince racquets are available, as well as  racquets for juniors in the 10 and under program.  Demo racquets can be checked out at the front desk.</p>\n<p>Racquet services such as stringing and regripping are offered, including express 24 hour service.  Check with JR, PRC’s stringer, for stringing advice related to tension, durability and feel.  The teaching professionals will also be happy to provide advice to match the best type of racquet for your style of game.</p>\n<p>PRC is also pleased to offer clothes from Antigua, In Between and various other vendors.  Team uniforms can also be ordered for USTA and high school teams.</p>\n<figure class=\"wp-block-gallery has-nested-images columns-3 is-cropped\"><figure class=\"wp-block-image size-large\"><img alt=\"Tennis Shoes at Princeton Racquet Club Pro Shop\" decoding=\"async\" height=\"640\" loading=\"lazy\" src=\"{{media}}/2016/01/IMG_6390.jpg\" width=\"480\"/><figcaption class=\"wp-element-caption\">Latest Footwear at Princeton Racquet Club Pro Shop</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Stringing Services at Princeton Racquet Club\" decoding=\"async\" height=\"514\" loading=\"lazy\" src=\"{{media}}/2016/01/JR-stringing.jpg\" width=\"514\"/><figcaption class=\"wp-element-caption\">JR, PRC stringer, will be happy to assist you</figcaption></figure></figure>\n<p><strong>Coming Soon:</strong></p>\n\n<p>New Releases of Babolat Pure Strike Family</p>\n\n<figure class=\"wp-block-image size-large\"><img alt=\"img_1214\" decoding=\"async\" height=\"640\" loading=\"lazy\" src=\"{{media}}/2016/11/IMG_1214.jpg\" width=\"480\"/></figure>",
+      "excerpt": "Prince and Babolat Racquets at the Princeton Racquet Shop Pro Shop at Princeton Racquet Club The Pro Shop at Princeton Racquet Club is a full service pro shop, stocked with racquets, footwear, grips and accessories, clothing and bags. The…",
+      "featured_image": "media/2016/01/racquets.jpg",
+      "images": [
+        "media/2016/01/Pro-shop-racquets.jpg",
+        "media/2016/01/IMG_4593.jpg",
+        "media/2016/01/IMG_6390.jpg",
+        "media/2016/01/JR-stringing.jpg",
+        "media/2016/11/IMG_1214.jpg"
+      ]
+    },
+    {
+      "id": 124,
+      "slug": "junior-tournaments",
+      "path": "/tennis-network/junior-programs/junior-tournaments/",
+      "parent": 111,
+      "title": "Junior Tournaments",
+      "modified": "2022-07-19T17:18:49",
+      "content": "<figure class=\"wp-block-gallery has-nested-images columns-3 is-cropped\"><figure class=\"wp-block-image size-large\"><img alt=\"Girl's 10's Orange Tournament\" decoding=\"async\" height=\"1600\" loading=\"lazy\" src=\"{{media}}/2016/06/20160625_144138.jpg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Having Fun at the Girl’s 10’s Tournament</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"USTA Junior Tournament at Princeton Racquet Club\" decoding=\"async\" height=\"640\" loading=\"lazy\" src=\"{{media}}/2016/01/jr-tourn.jpg\" width=\"480\"/><figcaption class=\"wp-element-caption\">Dennis explains the compass draw to the 10 and under players</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Boy's 10's Tourn\" decoding=\"async\" height=\"1600\" loading=\"lazy\" src=\"{{media}}/2016/06/20160625_140900.jpg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Having Fun at the Boy’s 10’s Tourn</figcaption></figure></figure>\n<h3><em><strong>USTA PRC Junior Tennis Tournaments 2022</strong></em></h3>\n<p>Junior Tournaments are a fun way to measure your progress against other players who are your age.  There are different types of formats – but all provide a junior to compete in at least 2 -3 matches/tournament.</p>\n<p>Tips Before Entering a Junior Tournament:  1.  Familiarize yourself with the Rules of Tennis and also review the USTA Middle States Rules and Regulations.  2.  Familiarize yourself different types of tournaments and select the level that would be most appropriate.  For a <a href=\"https://drive.google.com/open?id=13aQBmT_Y5oCNVkfsg40e1s11z20B7G3i\" rel=\"noopener\">USTA/MS Junior Guidebook</a>, click here.</p>\n<p>To view USTA Junior tournaments held at PRC, go to the USTA website and select junior tournaments, then search Princeton Racquet Club.</p>\n<h3><em><strong>UTR (Universal Tennis Rating) Events 2020</strong></em></h3>\n<p>Princeton Racquet Club is proud to be a premier UTR club and will offer a summer series of UTR events for juniors.  Go to <a href=\"https://www.myutr.com/clubs/3392?t=5\" rel=\"noopener\">myutr.com</a> and create a profile to join the PRC UTR club, and register for events.</p>\n<p>For questions or registration information, call <strong>(732) 329-6200</strong></p>",
+      "excerpt": "Having Fun at the Girl’s 10’s Tournament Dennis explains the compass draw to the 10 and under players Having Fun at the Boy’s 10’s Tourn USTA PRC Junior Tennis Tournaments 2022 Junior Tournaments are a fun way to measure your progress…",
+      "featured_image": "media/2016/06/20160625_144138.jpg",
+      "images": [
+        "media/2016/06/20160625_144138.jpg",
+        "media/2016/01/jr-tourn.jpg",
+        "media/2016/06/20160625_140900.jpg"
+      ]
+    },
+    {
+      "id": 117,
+      "slug": "adult-leagues-and-tournaments",
+      "path": "/tennis-network/adult-programs/adult-leagues-and-tournaments/",
+      "parent": 38,
+      "title": "Adult Leagues and Tournaments",
+      "modified": "2023-04-18T18:20:39",
+      "content": "<h4>COMPETITIVE ADULT INDOOR (September – April)</h4>\n<figure class=\"wp-block-gallery has-nested-images columns-3 is-cropped\"><figure class=\"wp-block-image size-large\"><img alt=\"Wednesday B Team at Princeton Racquet Club\" decoding=\"async\" height=\"679\" loading=\"lazy\" src=\"{{media}}/2016/01/IMG_6374.jpg\" width=\"679\"/><figcaption class=\"wp-element-caption\">CJWTL Wednesday B Team at Princeton Racquet Club</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"CJWTL A Team at Princeton Racquet Club\" decoding=\"async\" height=\"480\" loading=\"lazy\" src=\"{{media}}/2016/01/Mon-A-team.jpg\" width=\"640\"/><figcaption class=\"wp-element-caption\">CJWTL Monday A Team at Princeton Racquet Club</figcaption></figure></figure>\n<h6><em><strong>Central Jersey Women’s Traveling Leagues</strong></em></h6>\n<p>Doubles teams from indoor clubs compete weekly September to March in the greater Central Jersey area. Participants can play as regulars or as substitutes.</p>\n<ul>\n<li>A Team – Monday 11:00-1:00 pm &amp; Wednesday 11:00-1:00 pm</li>\n<li>B Team – Monday 11:00-1:00 pm &amp; Wednesday 11:00-1:00 pm</li>\n</ul>\n<h6><strong><em>USTA Leagues</em></strong></h6>\n<p>USTA Women’s 18 and over League (1 singles/3 doubles)</p>\n<p>2.5 18 and over Tuesday 12:30-2:30 pm</p>\n<p>3.5 18 and over  Friday 12:30-2:30 pm</p>\n<p>USTA Women’s 40 and over League (1 singles/3 doubles)</p>\n<p>3.0  Wednesday 9:00 -11:00 am and Saturday afternoons</p>\n<p>3.5  Thursday 8:00 – 10:00 am/10:00 – noon and 12:30 – 2:30 pm</p>\n<p>USTA Men’s 18 and over League (1 singles/3 doubles)</p>\n<p>3.0 Monday 8:00-9:30 pm</p>\n<p>3.5  Saturday  between 3:30 and 8:00 pm</p>\n<p>4.0  Thursday 8:00- 9:30 pm</p>\n<p>USTA Mixed Doubles 18 and 40 and over League (3 doubles)</p>\n<p>Saturday 8:00-10:00 pm</p>\n<h6><em><strong>Round Robin &amp; Match Play Leagues<br/>\n</strong></em></h6>\n<p>Women’s &amp; Men’s Doubles – $20.00/match – In house round robin leagues, supervised with coaching, price includes balls.  Sign up as a regular for the season or by the week.</p>\n<ul>\n<li>Women’s 2.5-3.0    Monday 12:30-2:00 pm</li>\n<li>Women’s 3.0-3.5     Friday 11:00-12:30 pm</li>\n<li>Women’s 3.5-4.0     Monday 9:30-11:00 am</li>\n<li>Women’s 3.5-4.0     Friday 9:30-11:00 am</li>\n<li>Women’s Singles     Tuesday and Friday 8:00 -9:30 am</li>\n<li>Men’s 3.0-3.5          Friday 2:30-4:00 pm</li>\n</ul>\n<p>Mixed Doubles (3.5 and above)    Friday 8:00-10:30 pm (contact Laurie Decker)</p>\n<p>Mixed Doubles (3.0-3.5) Saturday 8:30-10:30 pm (contact Doris Manahan)</p>\n\n<h4>COMPETITIVE ADULT SPRING &amp; SUMMER (April – July)</h4>\n<figure class=\"wp-block-gallery has-nested-images columns-3 is-cropped\"><figure class=\"wp-block-image size-large\"><img alt=\"Fed Cup returned in 2021\" decoding=\"async\" height=\"638\" loading=\"lazy\" src=\"{{media}}/2021/08/76C045B0-24CF-4A1E-AE72-3BAB6FD67375.jpg\" width=\"640\"/><figcaption class=\"wp-element-caption\">Fed Cup returned in 2021</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Sweet Warriors at District Championships\" decoding=\"async\" height=\"480\" loading=\"lazy\" src=\"{{media}}/2021/08/IMG_9456.jpg\" width=\"640\"/><figcaption class=\"wp-element-caption\">Sweet Warriors at District Championships</figcaption></figure></figure>\n<h6><em><strong>Match Play Round Robin Doubles:  </strong></em>Monday 9:30-11:00 am; 12:30-2:00 pm; Friday 9:30-11:00 am (3.5-4.0) and Friday 11:00-12:30 (3.0)</h6>\n<h6><em><strong>Match Play Round Robin Singles:  </strong></em>Wednesday &amp; Fridays  8:00-9:30 am</h6>\n<h6><em><strong>Fed Cup (fun, team round robin format):  </strong></em>   9:30-11:15 am (Summer)</h6>\n<p><em><strong>USTA </strong></em><strong><em> Spring and Summer Leagues</em><br/>\n</strong>PRC fields over 70 men’s and women’s teams throughout the year.  Teams are formed at specific ability levels using the National Tennis Rating Program (NTRP). Players who have never participated in the program can self-rate. Eight team members compete per match in 2 singles and 3 doubles teams. Matches are held home (PRC hard or clay courts) and away (greater Mercer area).   Teams play the same day &amp; time each week.    Contact Cos/Judy if you would like to captain  or join a team.  Age divisions are:  18 and over, 40 and over, 55 and over, 65 and over.</p>\n<p>2.5  Women’s Day (18+)   Friday 9:30 am</p>\n<p>3.0 Women’s  Day:   (18+) Monday 9:30 am, (40+) Friday 9:30 am     Evening:   (18+ &amp; 40+)  Monday 6:00 pm</p>\n<p>3.5  Women’s   Day:  (+18) Wednesday 9:30 am,   (40+) Tuesday 9:30 am      Evening (18+ and 40+) Wednesday 6 pm</p>\n<p>4.0  Women’s Day:  (+18) Thursday 10:00 am,  (40+) TBA      Evening  (+18 and 40+) Thursday 6:00 pm</p>\n<p>4.5 Women’s Evening:  (+18 and 40+) Tuesday 6:00 pm</p>\n<p>6.0 Combined Women’s Doubles:  (55+)  Thursday 9:30 am     (65+)  Tuesday 9:30 am (summer)</p>\n<p>7.0 Combined Women’s Doubles:  (55+)  Wednesday 9:30 am  (65+)  Tuesday 9:30 am (summer)</p>\n<p>8.0 Combined Women’s Doubles:  (55+)  Thursday 6:00-8:00 pm (summer)</p>\n<p>3.0 Men’s Weekend:  (+18 and 40+) Sunday mornings</p>\n<p>3.5 Men’s Weekend:  (+18) Saturday and (40+) Sunday</p>\n<p>4.0 Men’s Weekend:  (+18) Sunday and (40+) Saturday</p>\n<p>4.5 Men’s Weekend:  (+40 Saturday and (18+) Sunday</p>\n<h4>COMPETITIVE FALL (September – October)</h4>\n<p>USTA Tri Level Leagues:  Men’s and Women’s 3.5/4.0/4.5  Saturday 10:00 am and 2:00 pm</p>\n<p>For questions or registration information, call <strong>(732) 329-6200</strong></p>",
+      "excerpt": "COMPETITIVE ADULT INDOOR (September – April) CJWTL Wednesday B Team at Princeton Racquet Club CJWTL Monday A Team at Princeton Racquet Club Central Jersey Women’s Traveling Leagues Doubles teams from indoor clubs compete weekly September…",
+      "featured_image": "media/2016/01/District-Champs.jpg",
+      "images": [
+        "media/2016/01/IMG_6374.jpg",
+        "media/2016/01/Mon-A-team.jpg",
+        "media/2021/08/76C045B0-24CF-4A1E-AE72-3BAB6FD67375.jpg",
+        "media/2021/08/IMG_9456.jpg"
+      ]
+    },
+    {
+      "id": 115,
+      "slug": "summer-tennis-camps",
+      "path": "/tennis-network/summer-tennis-camps/",
+      "parent": 102,
+      "title": "Summer Tennis Camp 2026 – Registration is Now Open",
+      "modified": "2026-05-17T18:06:05",
+      "content": "<p>This slideshow requires JavaScript.</p>\n<h4><strong>SUMMER TENNIS CAMP 2026</strong></h4>\n<h5><strong>June 15* – August 21</strong></h5>\n<h6><strong>JUNIOR DEVELOPMENTAL, ACE COMPETITIVE AND HIGH PERFORMANCE CAMPS</strong></h6>\n<p>Campers, ages 6-16, beginners through intermediate levels, will be ability grouped the first day of each session.  The USTA 10 and under guidelines will be implemented (60’and 78’courts and red/orange/green dot balls).  Emphasis will be on stroke development, consistency, placement and depth, spins and footwork. Rules, positioning, strategy and tactics will be presented in drill and match situations.  The indoor courts may be used for the younger campers to protect them from the sun and heat.  Campers 11-17, beginner – intermediate, will be placed in the Developmental Camp.</p>\n<p>Campers, ages 10-18,  who participate in the Competitive Training camp must be committed to reaching their full potential and be actively pursuing a junior ranking or position on a school tennis team. Training will take place on clay and hard courts. These campers should demonstrate consistency, placement, depth and various spins on all shots. More emphasis will be on constructing points, developing a complete game, strategy, mental toughness and conditioning.</p>\n<p><strong>SESSIONS</strong></p>\n<p>Campers can attend the morning session (9:00-noon), afternoon session (1:00-4:00 pm) or all day sessions.  Match situations and play will be conducted in each session.  Drop in Rates are available on a daily basis.</p>\n<p><strong>                                                                                                                   2026   RATES </strong></p>\n<blockquote>\n<figure class=\"wp-block-image size-large\"><img alt=\"Junior Tennis Camp at Princeton Racquet Club\" decoding=\"async\" height=\"480\" loading=\"lazy\" src=\"{{media}}/2016/01/ice-cream.jpg\" width=\"640\"/><figcaption class=\"wp-element-caption\">Campers cooling off with ice cream party</figcaption></figure>\n<p><strong>Instructional</strong> (9:00-noon)<br/>\n 1 week  $270/week;   4-5 weeks  $255/week;   6 or more weeks $240/week</p>\n<p><strong>Match Play</strong> (1:00-4:00 pm)<br/>\n 1 week $ 270/wk</p>\n<p><strong>All Day</strong> (9:00 am-4:00 pm)<br/>\n 1 week $495/week; 4-5 weeks  $465/week;  6 or more weeks $435/week</p>\n<p>Rates are for Premier Members.  Members add $15/week for 1/2 day and $30 for all day.   Drop in rates and multi week discounts are available (listed in the <a href=\"https://drive.google.com/file/d/1nBSUjS1SJP_xSlXSXoZr9caFQi7nyvMG/view?usp=sharing\" rel=\"noopener\">PRC Summer Camp Brochure.</a></p>\n<p>A $50 non-refundable deposit per week is due to reserve a spot.   No make-ups/refunds for any camp days, unless for medical reasons with physician’s note.</p>\n</blockquote>\n<p><strong>Summer Kick off Camp </strong></p>\n<p>*June 15-19 1:00-4:00 pm   This camp is a fun kick off the summer camp for children who start summer vacations early.  RATE:  $270/week</p>\n<p><strong>PRC CAMP BENEFITS</strong></p>\n<p>•  Reasonable Rates and Flexible Times<br/>\n •  Top Teaching Pros (Certified)<br/>\n •  Guidelines and Policies for Safe Play<br/>\n •  Participate in one of the safest non-contact sports with social distancing<br/>\n •  Small groups with low student-pro ratios<br/>\n •  Breaks and lunch (if all day campers) <br/>\n •  Extended drop off and pick up <br/>\n •  Variety of court surfaces for training<br/>\n •  Learn a sport for a lifetime<br/>\n • USTA Tournaments and UTR events<br/>\n • Meeting new friends and fun</p>\n<p><strong>HIGH PERFORMANCE &amp; ELITE PROGRAMS</strong>:   Information regarding High Performance &amp; Elite Performance Programs available soon.</p>\n<p>For questions or registration information, call <strong>(732) 329-6200</strong></p>\n<p>To view or print the PRC Summer Junior Camp brochure, please click <a href=\"https://drive.google.com/file/d/1nBSUjS1SJP_xSlXSXoZr9caFQi7nyvMG/view?usp=sharing\" rel=\"noopener\">here.</a></p>\n<p>Register on CourtReserve or at the front desk.  To receive the multi week discounts, registration must be done through the front desk.</p>",
+      "excerpt": "This slideshow requires JavaScript. SUMMER TENNIS CAMP 2026 June 15* – August 21 JUNIOR DEVELOPMENTAL, ACE COMPETITIVE AND HIGH PERFORMANCE CAMPS Campers, ages 6-16, beginners through intermediate levels, will be ability grouped the first…",
+      "featured_image": "media/2019/08/IMG_3046.jpg",
+      "images": [
+        "media/2016/01/ice-cream.jpg"
+      ]
+    },
+    {
+      "id": 113,
+      "slug": "junior-fall-and-winter-schedule",
+      "path": "/tennis-network/junior-programs/junior-fall-and-winter-schedule/",
+      "parent": 111,
+      "title": "Junior Spring Schedule",
+      "modified": "2026-10-02T20:05:27",
+      "content": "<figure class=\"wp-block-gallery has-nested-images columns-3 is-cropped\"><figure class=\"wp-block-image size-large\"><img alt=\"HIgh Performance\" decoding=\"async\" height=\"908\" loading=\"lazy\" src=\"{{media}}/2024/02/ver-fotos-1.jpg\" width=\"1289\"/><figcaption class=\"wp-element-caption\">HIgh Performance</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"10 and under tennis\" decoding=\"async\" height=\"2133\" loading=\"lazy\" src=\"{{media}}/2018/07/IMG_9041.jpg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">10 and under tennis</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Coach Kaptan and campers\" decoding=\"async\" height=\"2133\" loading=\"lazy\" src=\"{{media}}/2018/07/IMG_9040.jpg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Coach Kaptan and campers</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Preparation is Key\" decoding=\"async\" height=\"640\" loading=\"lazy\" src=\"{{media}}/2018/07/IMG_8903.jpg\" width=\"508\"/><figcaption class=\"wp-element-caption\">Preparation is Key</figcaption></figure></figure>\n<p><strong>Spring Session:  April 20- June 21 (9 weeks) </strong></p>\n<p>Registration begins March 1st –</p>\n<p>Private and group lessons available. Rates and descriptions are below.</p>\n<p>Click <a href=\"https://drive.google.com/file/d/1sq6MjDXot0O0HHw-WJkj0zV13KW8PvD-/view?usp=sharing\" rel=\"noopener\">here</a> to view the Spring Junior Schedule for lessons and clinics.  </p>\n<p>Click <a href=\"https://drive.google.com/file/d/1FOCwMA9bZwyzuN4s3KAmOqhlHkX4X8bj/view?usp=share_link\" rel=\"noopener\">here</a> to <a href=\"https://docs.google.com/document/d/1U4gBGyg1LagsX8WE1p03UkLQFyorEyabIAnqOySNRsg/edit?usp=sharing\" rel=\"noopener\" target=\"_blank\">l</a>earn how to register at the PRC!</p>",
+      "excerpt": "HIgh Performance 10 and under tennis Coach Kaptan and campers Preparation is Key Spring Session: April 20- June 21 (9 weeks) Registration begins March 1st – Private and group lessons available. Rates and descriptions are below. Click here…",
+      "featured_image": "media/2016/01/20140729_104637.jpg",
+      "images": [
+        "media/2024/02/ver-fotos-1.jpg",
+        "media/2018/07/IMG_9041.jpg",
+        "media/2018/07/IMG_9040.jpg",
+        "media/2018/07/IMG_8903.jpg"
+      ]
+    },
+    {
+      "id": 111,
+      "slug": "junior-programs",
+      "path": "/tennis-network/junior-programs/",
+      "parent": 102,
+      "title": "Junior Programs",
+      "modified": "2018-07-24T19:23:53",
+      "content": "<figure class=\"wp-block-image size-large\"><img alt=\"Spring Junior League at Princeton Racquet Club\" decoding=\"async\" height=\"320\" loading=\"lazy\" src=\"{{media}}/2016/01/Jr-League.jpg\" width=\"640\"/><figcaption class=\"wp-element-caption\">Spring Junior League at Princeton Racquet Club</figcaption></figure>\n<h3>Junior Spring Indoor at PRC</h3>\n<p>(mid April – early June)</p>\n<ul>\n<li>Hot Shots (4-6 yrs old)</li>\n<li>USTA 10 and Under</li>\n<li>Junior Developmental (11-17 years old)</li>\n<li>High School Team Prep and Tournament Training</li>\n<li>High Performance</li>\n<li>Junior League</li>\n</ul>\n<h3>Junior Summer Outdoor at PRC</h3>\n<p>( mid June – end August)</p>\n<ul>\n<li>Hot Shots (4-6 yrs old)</li>\n<li>USTA 10 and Under</li>\n<li>Jr Developmental (11-17 years old)</li>\n<li>High School Team Prep and Tournament Training</li>\n<li>High Performance</li>\n<li>PRC Summer Camp</li>\n<li>USTA Junior Tournaments and Leagues</li>\n</ul>\n<h3>Junior Fall/Winter at PRC</h3>\n<p>(Session 1: September – December and Session 2:  January- early April)</p>\n<ul>\n<li>Hot Shots (4-6 yrs old)</li>\n<li>USTA 10 and Under</li>\n<li>Jr Developmental (11-17 years old)</li>\n<li>High School Team Prep and Tournament Training</li>\n<li>High Performance</li>\n<li>Junior Leagues</li>\n</ul>\n<p>For questions or registration information, call <strong>(732) 329-6200</strong></p>",
+      "excerpt": "Spring Junior League at Princeton Racquet Club Junior Spring Indoor at PRC (mid April – early June) Hot Shots (4-6 yrs old) USTA 10 and Under Junior Developmental (11-17 years old) High School Team Prep and Tournament Training High…",
+      "featured_image": "media/2016/01/Jr-League.jpg",
+      "images": [
+        "media/2016/01/Jr-League.jpg"
+      ]
+    },
+    {
+      "id": 109,
+      "slug": "adult-fall-and-winter-schedule",
+      "path": "/tennis-network/adult-programs/adult-fall-and-winter-schedule/",
+      "parent": 38,
+      "title": "Adult  Spring  Programs",
+      "modified": "2026-03-05T15:52:33",
+      "content": "<h3>Spring Session 2026:  April 20-  June 21 (9 weeks)</h3>\n<p>Registration starts March 1st</p>\n<figure class=\"wp-block-gallery has-nested-images columns-3 is-cropped\"><figure class=\"wp-block-image size-large\"><img alt=\"Beginner Adults\" decoding=\"async\" height=\"480\" loading=\"lazy\" src=\"{{media}}/2016/06/FullSizeRender_3.jpg\" width=\"640\"/><figcaption class=\"wp-element-caption\">Beginner Clinics</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Adult Lessons\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2021/06/img_9138-2-scaled.jpg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Adult Lessons</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Game Drills\" decoding=\"async\" height=\"480\" loading=\"lazy\" src=\"{{media}}/2017/02/IMG_3900.jpg\" width=\"640\"/><figcaption class=\"wp-element-caption\">Game Drills</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Singles Match Play\" decoding=\"async\" height=\"498\" loading=\"lazy\" src=\"{{media}}/2016/06/FullSizeRender-3.jpg\" width=\"640\"/><figcaption class=\"wp-element-caption\">Singles Strategy with Coach Judy</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Match Plays\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2022/04/img_1422-1-scaled.jpg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Match Plays</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Men’s Round Robin 2:30\" decoding=\"async\" height=\"480\" loading=\"lazy\" src=\"{{media}}/2017/02/IMG_3914.jpg\" width=\"480\"/><figcaption class=\"wp-element-caption\">Men’s Round Robin 2:30</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"NSA USTA Tri Level Sectional Champions\" decoding=\"async\" height=\"600\" loading=\"lazy\" src=\"{{media}}/2023/01/photo-2023-01-29-16-13-55.jpg\" width=\"800\"/><figcaption class=\"wp-element-caption\">NSA USTA Tri Level Sectional Champions</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Super Senioritas – USTA National Champions\" decoding=\"async\" height=\"256\" loading=\"lazy\" src=\"{{media}}/2022/02/img_1690.jpg\" width=\"506\"/><figcaption class=\"wp-element-caption\">Super Senioritas – USTA National Champions</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Reserve a Court\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2020/11/img_7177-1.jpg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Reserve a Court</figcaption></figure></figure>\n<p>Registration starts March 1st.</p>\n<p>Click <a href=\"https://drive.google.com/file/d/1aQm1KPbIbg7IJu5snTIt8kHZVc9uWBwg/view?usp=sharing\" rel=\"noopener\">here</a> to view the Current Spring Adult Day, Evening and Weekend Flyer with Dates and Rates</p>\n<p>Click <a href=\"https://drive.google.com/file/d/1FOCwMA9bZwyzuN4s3KAmOqhlHkX4X8bj/view?usp=share_link\" rel=\"noopener\">here</a> to learn how<a href=\"https://docs.google.com/document/d/1U4gBGyg1LagsX8WE1p03UkLQFyorEyabIAnqOySNRsg/edit?usp=sharing\" rel=\"noopener\"> t</a>o register at the PRC!</p>",
+      "excerpt": "Spring Session 2026: April 20- June 21 (9 weeks) Registration starts March 1st Beginner Clinics Adult Lessons Game Drills Singles Strategy with Coach Judy Match Plays Men’s Round Robin 2:30 NSA USTA Tri Level Sectional Champions Super…",
+      "featured_image": "media/2016/01/Adult-Clinic.jpg",
+      "images": [
+        "media/2016/06/FullSizeRender_3.jpg",
+        "media/2021/06/img_9138-2-scaled.jpg",
+        "media/2017/02/IMG_3900.jpg",
+        "media/2016/06/FullSizeRender-3.jpg",
+        "media/2022/04/img_1422-1-scaled.jpg",
+        "media/2017/02/IMG_3914.jpg",
+        "media/2023/01/photo-2023-01-29-16-13-55.jpg",
+        "media/2022/02/img_1690.jpg",
+        "media/2020/11/img_7177-1.jpg"
+      ]
+    },
+    {
+      "id": 102,
+      "slug": "tennis-network",
+      "path": "/tennis-network/",
+      "parent": 0,
+      "title": "Tennis Network",
+      "modified": "2025-07-25T20:15:32",
+      "content": "<h3>Tennis Network is the official program and teaching staff of the Princeton Racquet Club.</h3>\n<h3>Tennis Network Staff at PRC</h3>\n<p>The professional staff of Tennis Network is available to provide quality instructional and competitive programs at the Princeton Racquet Club. Outside teaching professionals are not permitted.</p>\n<h3>Directors: </h3>\n<p>Colleen Cosgrove, USPTA/PTR<br/>\nJudith Davidson Vogt, USPTA/PTR</p>\n<p>For a complete list of PRC teaching professionals with bios, click here <a href=\"https://drive.google.com/open?id=1i56kSA4LSaekpHhJ-WUthF8y-o4mQxYl\" rel=\"noopener\">Teaching Professionals</a></p>\n\n<h3>Private Lesson Rates (effective summer 2025)</h3>\n<figure class=\"wp-block-table\"><table>\n<tbody>\n<tr>\n<td>Rates</td>\n<td>Outdoor</td>\n<td>Indoor</td>\n<td>Indoor Prime</td>\n</tr>\n<tr>\n<td>Per Person</td>\n<td></td>\n<td>Mon-Fri\n<p>before 5 pm</p></td>\n<td>M-F after 5 pm &amp;\n<p>Sat &amp; Sun</p></td>\n</tr>\n<tr>\n<td>1 Hour Premier Member</td>\n<td>$110</td>\n<td>$110</td>\n<td>$110</td>\n</tr>\n<tr>\n<td>1 Hour  Member</td>\n<td>$115</td>\n<td>$115</td>\n<td>$115</td>\n</tr>\n<tr>\n<td>Half hour Semi Pvt Premier Member</td>\n<td>$55</td>\n<td>$55</td>\n<td>$55</td>\n</tr>\n<tr>\n<td>Half hour Semi Pvt Member</td>\n<td>$58</td>\n<td>$58</td>\n<td>$58</td>\n</tr>\n<tr>\n<td>Group of 3-6</td>\n<td>see front desk</td>\n<td>see front desk</td>\n<td>see front desk</td>\n</tr>\n</tbody>\n</table></figure>\n<p>For questions or registration information, call (732) 329-6200</p>",
+      "excerpt": "Tennis Network is the official program and teaching staff of the Princeton Racquet Club. Tennis Network Staff at PRC The professional staff of Tennis Network is available to provide quality instructional and competitive programs at the…",
+      "featured_image": "media/2021/03/IMG_5070-scaled.jpg",
+      "images": []
+    },
+    {
+      "id": 100,
+      "slug": "outdoor-complex",
+      "path": "/about-us/facilities-and-features/outdoor-complex/",
+      "parent": 81,
+      "title": "Outdoor Complex",
+      "modified": "2025-07-25T20:10:39",
+      "content": "<figure class=\"wp-block-image size-large\"><img alt=\"Hard Courts at Princeton Racquet Club\" decoding=\"async\" height=\"392\" loading=\"lazy\" src=\"{{media}}/2016/01/hard-courts.jpg\" width=\"640\"/><figcaption class=\"wp-element-caption\">Hard Courts at Princeton Racquet Club</figcaption></figure>\n<p>The outdoor complex at the Princeton Racquet Club consists of four hard courts and six clay Hydro Courts. Court reservations can be made up to one week in advance.  Lessons, league and tournaments provide additional opportunities to play on the courts.</p>\n<h5>Why Har Tru (clay) Courts?</h5>\n<ul>\n<li>Softer on hip, knee and ankle</li>\n<li>Reduce risk of injury</li>\n<li>Cooler temperatures</li>\n<li>Slower ball for more enjoyment</li>\n<li>Surface drys quickly after rain</li>\n<li>Easier on eyes, clothing and equipment</li>\n</ul>\n<h3>Outdoor Season: April – October</h3>\n<p>Clay Courts (6)  Premier Member:  $20/hour    Member:  $22/hour<br/>\nHard Courts (4)   Premier Member:  $18/Hour  Member:  $20/hour<br/>\nIndoor Courts (June 16- September 2) $36/hour (PM)  $39/hour (Member)</p>\n<h3>Hours of Operation: Daily 6:30am to dusk  </h3>\n<p>Players will be able to play by reserving a court and arranging their own games or by joining a league or lesson conducted by Princeton Racquet Club/Tennis Network.<br/>\nOpen time (available, unreserved court time) can be reserved by players up to seven days in advance (Premier Members) and five days in advance for Members</p>\n<p>The office, pro shop and nursery are open throughout the summer.</p>\n<p>See <a href=\"{{base}}/tennis-network/\"><strong>Tennis Network</strong></a> page for Private and Group Lesson Rates, and Open Court Rates (June-Sept)</p>\n<p>For questions or registration information, call <strong>(732) 329-6200</strong>.</p>",
+      "excerpt": "Hard Courts at Princeton Racquet Club The outdoor complex at the Princeton Racquet Club consists of four hard courts and six clay Hydro Courts. Court reservations can be made up to one week in advance. Lessons, league and tournaments…",
+      "featured_image": "media/2016/01/hard-courts.jpg",
+      "images": [
+        "media/2016/01/hard-courts.jpg"
+      ]
+    },
+    {
+      "id": 98,
+      "slug": "indoor-complex",
+      "path": "/about-us/facilities-and-features/indoor-complex/",
+      "parent": 81,
+      "title": "Indoor Complex",
+      "modified": "2026-09-14T16:13:46",
+      "content": "<figure class=\"wp-block-gallery has-nested-images columns-3 is-cropped\"><figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2026/08/IMG_1407-2-scaled.jpeg\" width=\"1600\"/></figure><figure class=\"wp-block-image size-large\"><img alt=\"barn court at Princeton Racquet Club\" decoding=\"async\" height=\"480\" loading=\"lazy\" src=\"{{media}}/2016/01/barn-court.jpg\" width=\"640\"/><figcaption class=\"wp-element-caption\">Court 1 Barn</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"spacious upper lobby\" decoding=\"async\" height=\"480\" loading=\"lazy\" src=\"{{media}}/2017/09/IMG_8474.jpg\" width=\"640\"/><figcaption class=\"wp-element-caption\">spacious upper lobby</figcaption></figure></figure>\n<p>The indoor complex at Princeton Racquet Club consists of six cushion deco turf hard courts.   Court 1 (fondly referred to as “the barn”) is one of the oldest indoor courts in the area.  Courts 1 and 2 are also lined for two pickleball/badminton courts.   Enjoy your lesson or game on this private court.  Courts 2-6 are in the main building.  Court 2, formerly a chapel for the 7th Day Adventist, is another private court and is a favorite for group lessons and the 10 and under program.  Courts 3-6 are considered the “main courts”</p>\n<p>You can play tennis at PRC at a regular weekly time (contract), on an open court, or by participating in one of the numerous programs conducted each week at the club.  Everyone who plays at PRC is automatically a Member (free) and must create an account on CourtReserve.  Players have the option of joining as a Premier Member to receive discounts on court reservations, lessons, events and the Pro Shop and other benefits.  The membership year is August 1, 2024-July 31 2025,  Premier Membership:  Adult ($60); Junior ($45) and Family ($110) – includes tax.</p>\n<h3>Seasonal Contract and Hourly Rates (2026-27)</h3>\n<p>Seasonal contract court time affords players the opportunity to play weekly on a scheduled day and time during the main indoor season (September – May).  A designated court captain must submit the application with one check or credit card for the $300 (nonrefundable) prior to the start of the season.   PRC will create a schedule for your round-robin matches if the full deposit is received. <em>Courts that have not been reserved by March 21st will be available to people on the waiting list or players who would like to switch their day/time.</em></p>\n<p>The tennis season will run 32 weeks beginning on September 3, 2026.  Pickleball and Badminton contracts run 40 weeks.  Seasonal contracts will be suspended on Thanksgiving Day and from December 24th to January 1st.  Open court time will be available at a holiday rate.  All players must  and sign a PRC Waiver Form.</p>\n<p>Premier Members may reserve open courts (when available) up to seven days in advance at a rate of $2/hour more than the seasonal contract  rate.  Members may reserve courts up to 5 days in advance at a rate $4/hour more than the seasonal contract rate.</p>\n<figure class=\"wp-block-table\"><table>\n<tbody>\n<tr>\n<th></th>\n<th>1.5 hr Season Rate</th>\n<th>Seasonal Hourly Rate</th>\n</tr>\n<tr>\n<th>\n<h5>Weekdays</h5>\n</th>\n<th></th>\n<th></th>\n</tr>\n<tr>\n<td>6:30-9:30 am</td>\n<td>$2112</td>\n<td>$44.00</td>\n</tr>\n<tr>\n<td>9:30-2:00 pm</td>\n<td>$2304</td>\n<td>$48.00</td>\n</tr>\n<tr>\n<td>2:00-3:30 pm</td>\n<td>$2016</td>\n<td>$42.00</td>\n</tr>\n<tr>\n<td>3:30-5:00 pm</td>\n<td>$2496</td>\n<td>$52.00</td>\n</tr>\n<tr>\n<td>5:00-9:30 pm</td>\n<td>$3072</td>\n<td>$64.00</td>\n</tr>\n<tr>\n<td>9:30-11:00 pm</td>\n<td>$2352</td>\n<td>$49.00</td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<th>\n<h5>Weekends</h5>\n</th>\n<th></th>\n<th></th>\n</tr>\n<tr>\n<td>6:30-8:00 am</td>\n<td>$2640</td>\n<td>$57.00</td>\n</tr>\n<tr>\n<td>8:00-9:30 am</td>\n<td>$2784</td>\n<td>$60.00</td>\n</tr>\n<tr>\n<td>9:30-12:30 pm</td>\n<td>$3072</td>\n<td>$64.00</td>\n</tr>\n<tr>\n<td>12:30-6:30 pm</td>\n<td>$2784</td>\n<td>$60.00</td>\n</tr>\n<tr>\n<td>6:30-11:00 pm</td>\n<td>$2640</td>\n<td>$57.00</td>\n</tr>\n</tbody>\n</table></figure>\n<p>For questions or registration information, call <strong>(732) 329-6200</strong>.</p>",
+      "excerpt": "Court 1 Barn spacious upper lobby The indoor complex at Princeton Racquet Club consists of six cushion deco turf hard courts. Court 1 (fondly referred to as “the barn”) is one of the oldest indoor courts in the area. Courts 1 and 2 are…",
+      "featured_image": "media/2026/08/IMG_1407-2-scaled.jpeg",
+      "images": [
+        "media/2026/08/IMG_1407-2-scaled.jpeg",
+        "media/2016/01/barn-court.jpg",
+        "media/2017/09/IMG_8474.jpg"
+      ]
+    },
+    {
+      "id": 81,
+      "slug": "facilities-and-features",
+      "path": "/about-us/facilities-and-features/",
+      "parent": 394,
+      "title": "Facilities and Features",
+      "modified": "2024-08-24T23:58:24",
+      "content": "<figure class=\"wp-block-image size-large\"><img alt=\"USTA Outstanding Facility Award\" decoding=\"async\" height=\"500\" loading=\"lazy\" src=\"{{media}}/2016/01/Facilty-Andy.jpg\" width=\"647\"/><figcaption class=\"wp-element-caption\">Andy Andrews, VP USTA, presents the USTA Outstanding Facility Award to the Princeton Racquet Club</figcaption></figure>\n<h3>PRC notable features:</h3>\n<p><strong>Tennis Network</strong>: The official program of the Princeton Racquet Club. See the <a href=\"{{base}}/tennis-network/\">Tennis Network</a> page for a list of the instructors and the rates for private and group lessons.</p>\n<p><strong>Sustainability:  PRC is committed to sustainable renewable energy- solar array completed 3/12</strong></p>\n<p><strong>Pro Shop and Stringing Services</strong>: Demo our wide selection of Prince and Babolat racquets.  Purchase a new racquet or tune up your racquet with new strings or grips. Tennis necessities such as socks, wristbands, headbands, bags, hats, shirts, shorts or shoes are available.</p>\n<p><strong>Locker Rooms</strong>: Restrooms, lockers and showers are available in both the main building and the barn.</p>\n<p><strong>Lobbies: A spacious upper lobby with excellent court side viewing and two lower lobbies provide members a comfortable setting to chat, laugh, and enjoy social moments before or after a match. </strong></p>\n<p><strong>Beverages and Snacks</strong>: Complimentary coffee and tea are available in the lower lobby,  as well as snack and beverage machines.</p>\n<p><strong>Free WiFi</strong>: Enjoy the convenience of free Internet access.</p>\n<p><strong>All Purpose Room</strong>: Stretching/warm-up area and free weights. A nice room for meetings or seminars.</p>\n<p><strong>PRC Memorial Garden:  </strong>Sit in this lovely garden, located next to the clay courts, and pay tribute to those players who have a tree planted in their memory.  Reflect how fortunate you are to play tennis.</p>\n<p>For questions or registration information, call (732) 329-6200.</p>",
+      "excerpt": "Andy Andrews, VP USTA, presents the USTA Outstanding Facility Award to the Princeton Racquet Club PRC notable features: Tennis Network : The official program of the Princeton Racquet Club. See the Tennis Network page for a list of the…",
+      "featured_image": "media/2016/01/Facilty-Andy.jpg",
+      "images": [
+        "media/2016/01/Facilty-Andy.jpg"
+      ]
+    },
+    {
+      "id": 394,
+      "slug": "about-us",
+      "path": "/about-us/",
+      "parent": 0,
+      "title": "About us",
+      "modified": "2023-06-25T07:49:43",
+      "content": "<figure class=\"wp-block-gallery has-nested-images columns-3 is-cropped\"><figure class=\"wp-block-image size-large\"><img alt=\"Pro shop at Princeton Racquet Club\" decoding=\"async\" height=\"480\" loading=\"lazy\" src=\"{{media}}/2016/01/Pro-shop-racquets.jpg\" width=\"640\"/><figcaption class=\"wp-element-caption\">Prince and Babolat Racquets at the Princeton Racquet Shop</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"barn court at Princeton Racquet Club\" decoding=\"async\" height=\"480\" loading=\"lazy\" src=\"{{media}}/2016/01/barn-court.jpg\" width=\"640\"/><figcaption class=\"wp-element-caption\">Court 1 Barn</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"PRC front entrance\" decoding=\"async\" height=\"415\" loading=\"lazy\" src=\"{{media}}/2017/05/IMG_4433.jpg\" width=\"640\"/><figcaption class=\"wp-element-caption\">PRC front entrance</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Main Courts at Princeton Racquet Club\" decoding=\"async\" height=\"480\" loading=\"lazy\" src=\"{{media}}/2016/01/main-courts-players.jpg\" width=\"640\"/><figcaption class=\"wp-element-caption\">Main Courts at Princeton Racquet Club</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Aerial view at the Princeton Racquet Club\" decoding=\"async\" height=\"325\" loading=\"lazy\" src=\"{{media}}/2016/01/aerial-view-of-PRC-facilities-1.jpg\" width=\"408\"/><figcaption class=\"wp-element-caption\">Aerial view at the Princeton Racquet Club</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Front desk at the Princeton Racquet Club\" decoding=\"async\" height=\"292\" loading=\"lazy\" src=\"{{media}}/2016/01/entry_lobby_jpg-e1453929038629.jpg\" width=\"305\"/><figcaption class=\"wp-element-caption\">Front desk at the Princeton Racquet Club</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Memorial Garden at Princeton Racquet Club\" decoding=\"async\" height=\"480\" loading=\"lazy\" src=\"{{media}}/2016/01/Rainbow.jpg\" width=\"640\"/><figcaption class=\"wp-element-caption\">Memorial Garden at Princeton Racquet Club</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Hard Courts at Princeton Racquet Club\" decoding=\"async\" height=\"392\" loading=\"lazy\" src=\"{{media}}/2016/01/hard-courts.jpg\" width=\"640\"/><figcaption class=\"wp-element-caption\">Hard Courts at Princeton Racquet Club</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Outside Clay Courts at the Princeton Racquet Club\" decoding=\"async\" height=\"400\" loading=\"lazy\" src=\"{{media}}/2016/01/outside_b_jpg.jpg\" width=\"639\"/><figcaption class=\"wp-element-caption\">Outside Clay Courts at the Princeton Racquet Club</figcaption></figure></figure>\n<h2>Princeton Racquet Club</h2>\n<p>Proprietors: Colleen Cosgrove &amp; Judith Davidson Vogt</p>\n<p>Indoor Season: September – May</p>\n<p>Outdoor Season: April – October</p>\n<h3>PRC Courts</h3>\n<p>The indoor complex at Princeton Racquet Club consists of six cushion deco turf hard courts. You can play tennis at PRC at a regular weekly time (contract), on an open court, or by participating in one of the numerous programs conducted each week at the club.</p>\n<p>The outdoor complex consists of 10 courts (6 har tru/clay and 4 hard deco turf).  There is also a beautiful seating area in the PRC Memorial Garden.</p>\n<h3>Hours of Operation</h3>\n<h6>Indoor Facility:</h6>\n<p>Daily</p>\n<p>6:30 am – 11:00 pm</p>\n<p>Weekends</p>\n<p>6:30 am – 10:00 pm</p>\n\n<h4>PRC Administrative Staff:</h4>\n<p>Proprietors:  Colleen Cosgrove &amp; Judith Davidson Vogt</p>\n<p>Administration Staff:  Doris Manahan</p>\n<p>Facilities Staff:  Maria, Dennis and Nelson Oliveira</p>",
+      "excerpt": "Prince and Babolat Racquets at the Princeton Racquet Shop Court 1 Barn PRC front entrance Main Courts at Princeton Racquet Club Aerial view at the Princeton Racquet Club Front desk at the Princeton Racquet Club Memorial Garden at…",
+      "featured_image": "media/2016/01/PRC-Logo.png",
+      "images": [
+        "media/2016/01/Pro-shop-racquets.jpg",
+        "media/2016/01/barn-court.jpg",
+        "media/2017/05/IMG_4433.jpg",
+        "media/2016/01/main-courts-players.jpg",
+        "media/2016/01/aerial-view-of-PRC-facilities-1.jpg",
+        "media/2016/01/entry_lobby_jpg-e1453929038629.jpg",
+        "media/2016/01/Rainbow.jpg",
+        "media/2016/01/hard-courts.jpg",
+        "media/2016/01/outside_b_jpg.jpg"
+      ]
+    },
+    {
+      "id": 38,
+      "slug": "adult-programs",
+      "path": "/tennis-network/adult-programs/",
+      "parent": 102,
+      "title": "Adult Programs",
+      "modified": "2021-08-20T18:44:17",
+      "content": "<figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2021/06/img_9138.jpg\" width=\"1600\"/></figure>\n<h3><a href=\"{{base}}/tennis-network/adult-programs/adult-fall-and-winter-schedule/\">Spring at PRC</a></h3>\n<p>(mid April – early June)</p>\n<ul>\n<li>Daytime Indoor Private and Group Lessons</li>\n<li>Daytime Outdoor Private and Group Lessons</li>\n<li>Evening &amp; Weekend Indoor &amp; Outdoor Private and Group Lessons</li>\n<li>Social &amp; Competitive (USTA) League Play</li>\n</ul>\n<h3>Summer at PRC</h3>\n<p>(mid June – August)</p>\n<ul>\n<li>Morning Lessons &amp; Drills</li>\n<li>Evening &amp; Weekend Indoor &amp; Outdoor Lessons</li>\n<li>Social and Competitive (USTA) League Play</li>\n</ul>\n<h3>Fall/Winter at PRC</h3>\n<p>(Session 1:  September – December; Session 2:  January – early April)</p>\n<ul>\n<li>Daytime Private and Group Lesson</li>\n<li>Evening &amp; Weekend Private and Group Lessons</li>\n<li>Social and Competitive (USTA and CJWTL) league Play</li>\n</ul>\n<p>For questions or registration information, call (732) 329-6200</p>",
+      "excerpt": "Spring at PRC (mid April – early June) Daytime Indoor Private and Group Lessons Daytime Outdoor Private and Group Lessons Evening & Weekend Indoor & Outdoor Private and Group Lessons Social & Competitive (USTA) League Play Summer at PRC…",
+      "featured_image": "media/2016/03/IMG_8030.jpg",
+      "images": [
+        "media/2021/06/img_9138.jpg"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "id": 8876,
+      "slug": "happy-hanukkah-8",
+      "path": "/2026/12/06/happy-hanukkah-8/",
+      "date": "2026-12-06T13:22:45",
+      "title": "Happy Hanukkah!",
+      "categories": [
+        "uncategorized"
+      ],
+      "content": "<p><figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"341\" loading=\"lazy\" src=\"{{media}}/2018/12/is.jpg\" width=\"341\"/></figure>We send good wishes, peace and light to our members for a very Happy Hanukkah.</p>",
+      "excerpt": "We send good wishes, peace and light to our members for a very Happy Hanukkah.",
+      "featured_image": "media/2018/12/is.jpg",
+      "images": [
+        "media/2018/12/is.jpg"
+      ]
+    },
+    {
+      "id": 8863,
+      "slug": "holiday-schedule-december-24-jan-3",
+      "path": "/2026/12/06/holiday-schedule-december-24-jan-3/",
+      "date": "2026-12-06T10:10:40",
+      "title": "Holiday Schedule Dec 24- Jan 3",
+      "categories": [
+        "adult",
+        "badminton",
+        "events",
+        "juniors",
+        "news",
+        "pickleball"
+      ],
+      "content": "<p><figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"1212\" loading=\"lazy\" src=\"{{media}}/2017/12/Rev-PRC-sign.jpg\" width=\"1600\"/></figure>PRC will offer a full array of tennis activities over the holidays for your enjoyment with your friends and family members.  The club will close at 4:00 pm on Christmas Eve and be closed on December 25th so that our staff can share the holiday with their friends and family.    Seasonal contract courts will be on break from December 24-January 1st.   Open court time is available for a <strong>special holiday rate</strong> between December 24- January 1st.  Reservations can be made through CourtReserve or by calling the front desk.  The barn (ct 1) and court 2 will be available for tennis, pickleball and badminton reservations.  For a list list of <strong>holiday hours</strong> and<strong> programming information</strong>, schedule of activities click <a href=\"https://drive.google.com/file/d/1x3wxpjpNjUbbtGTVMy1PndLviqX9uzSf/view?usp=sharing\" rel=\"noopener\">here</a>.  Spaces for match plays and camps is limited.</p>\n<p>Coach Mansour will be conducting Game Drills and match plays from December 22nd – January 3rd.    Coaches Kaptan, Raj  and JR will hold adult mini camps on December 26-27 and Jan 2-3 and in the evenings Dec 28-30.  Coaches Scott and Raj will direct Junior Mini Camps  for the Developmental and HP 10 and under levels on Dec 28-31 and Match Plays on Dec 26 and Jan 2nd.  Click <a href=\"https://drive.google.com/file/d/16LoCBu2EJswCuwY2a5Y_VxFSHfuf6RZa/view?usp=sharing\" rel=\"noopener\">here</a> for Junior and Adult Camp information.</p>\n<p><a href=\"https://drive.google.com/open?id=141zizSQ7ZPtOPATurYMJ_EJQWpFgxcek\" rel=\"noopener\">  </a>Registration is available online on CourtReserve and at the front desk.  A special holiday rate will be offered for private lessons.  Teaching Pros will be available by appointment.</p>\n<p>The fall session of the adult and junior clinics will conclude on December 21st.   The Winter session will start on January 4th.  Register now for adult and junior clinics.</p>",
+      "excerpt": "PRC will offer a full array of tennis activities over the holidays for your enjoyment with your friends and family members. The club will close at 4:00 pm on Christmas Eve and be closed on December…",
+      "featured_image": "media/2017/12/Rev-PRC-sign.jpg",
+      "images": [
+        "media/2017/12/Rev-PRC-sign.jpg"
+      ]
+    },
+    {
+      "id": 8860,
+      "slug": "thanksgiving-schedule-3",
+      "path": "/2026/11/24/thanksgiving-schedule-3/",
+      "date": "2026-11-24T07:27:03",
+      "title": "Thanksgiving Schedule",
+      "categories": [
+        "adult",
+        "events",
+        "juniors",
+        "news"
+      ],
+      "content": "<p><figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"240\" loading=\"lazy\" src=\"{{media}}/2016/11/240_F_43492402_D2yUNDqE9h4wEHY8LtuZOCvHmSjosjQw.jpg\" width=\"297\"/></figure>Princeton Racquet Club will be open on Thanksgiving Day from 8:00 am- 4:00 pm.  All adult and junior clinics and court time will be held on Wednesday, Friday-Sunday.  Open court time can be reserved at a holiday rate for Thanksgiving Day.   A post Thanksgiving match play will be held on Friday from 9:30-11:00 (men’s and women’s doubles).  A men’s doubles match play will be held on Friday from 2:30-4:00 pm.  Contact Coach Mansour to reserve a spot or sign up on CourtReserve.</p>\n<p>If you plan to play on Thanksgiving Day, to receive the holiday discount go to Reservations, Select Indoor courts, select the date of Nov 26, click time and court #, Reservation type:  select “Thanksgiving Day Holiday Rate.”  Open court time will also be available on Wednesday and Friday – Sunday at regular rates.  To make a court reservation,  log in or create an account on CourtReserve, go to Reservations, Select Indoor courts, date, time, court #, Reservation type: select “Court Reservation”.    Please call the front desk if you need assistance.</p>",
+      "excerpt": "Princeton Racquet Club will be open on Thanksgiving Day from 8:00 am- 4:00 pm. All adult and junior clinics and court time will be held on Wednesday, Friday-Sunday. Open court time can be reserved…",
+      "featured_image": "media/2016/11/240_F_43492402_D2yUNDqE9h4wEHY8LtuZOCvHmSjosjQw.jpg",
+      "images": [
+        "media/2016/11/240_F_43492402_D2yUNDqE9h4wEHY8LtuZOCvHmSjosjQw.jpg"
+      ]
+    },
+    {
+      "id": 8848,
+      "slug": "register-for-winter-session-now",
+      "path": "/2026/11/23/register-for-winter-session-now/",
+      "date": "2026-11-23T17:56:06",
+      "title": "Register for Winter Session Now",
+      "categories": [
+        "adult",
+        "badminton",
+        "juniors",
+        "leagues",
+        "match-play",
+        "news",
+        "pickleball",
+        "usta"
+      ],
+      "content": "<p><figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"620\" loading=\"lazy\" src=\"{{media}}/2016/01/photo.jpg\" width=\"698\"/></figure>Priority registration for students enrolled in the fall session is over and registration for the adult and junior session 2 (winter) is open to everyone.   The winter session starts on January 4th.   Click <a href=\"https://drive.google.com/file/d/1i5m8Rk-7sFViKBzSLmXNn0BoMWi4pom_/view?usp=sharing\" rel=\"noopener\">here</a> for the latest fall/winter junior flyer and <a href=\"https://drive.google.com/file/d/1I1lPbRgogZ35cG7ac599MqARFWejToiy/view?usp=sharing\" rel=\"noopener\">here</a> for the latest fall/winter adult flyer.  It is not too late to join fall clinics (pending openings) and the rates will be prorated.  Private and small group lessons are also available.  Email Judy Vogt for Pickleball supervised play (weekday mornings).   Contact Coach Kul pickleball supervised play in the evenings/weekends and Badminton clinics and play.  Contact  Doris for open court time for Pickleball and badminton.  If you have any questions, please email us at princetonracquetclub@gmail.com or visit or call the front desk (732-329-6200).</p>",
+      "excerpt": "Priority registration for students enrolled in the fall session is over and registration for the adult and junior session 2 (winter) is open to everyone. The winter session starts on January 4th.…",
+      "featured_image": "media/2016/01/photo.jpg",
+      "images": [
+        "media/2016/01/photo.jpg"
+      ]
+    },
+    {
+      "id": 8841,
+      "slug": "congratulations-cos",
+      "path": "/2026/11/11/congratulations-cos/",
+      "date": "2026-11-11T19:40:37",
+      "title": "Congratulations, Cos",
+      "categories": [
+        "news",
+        "social"
+      ],
+      "content": "<figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"864\" loading=\"lazy\" src=\"{{media}}/2026/11/IMG_5463.jpeg\" width=\"1600\"/></figure>The 27th Middle States Hall of Fame Induction Dinner and Auction took place at Reading Country Club in Reading, Pa. on Thursday, October 29. The event raised nearly $27,000, with all proceeds benefiting the USTA Foundation, specifically supporting programs in Middle States.\n\nThe 2026 inductee class included Colleen Cosgrove, Bill Eydler, Donald Hutchison, Patrick Shields, and Nancy Wilkins.\n\nCongratulations to these five deserving inductees, and thank you to everyone that made the night so special! Take a look at their induction videos at the link below.\n\n<a href=\"https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.usta.com%2Fen%2Fhome%2Fabout-usta%2Fusta-awards%2Fmiddlestates%2Fhall-of-fame.html%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFwbldrMUJoNWZkSVFVMUVYc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH5FiKUbj0-yh1vg2t_7VrFsC5Qydct7OyaNT47087EVFZJrPoQsPse9kGHEl_aem_0aNytRubynz6pWcIVyiB0w&amp;h=AUB25eqCIDsWDy9ev9xyqmxmMNXbJHypFH2BGfHe2V4n4wtsqfCKUhbvhXxru8o683ToRsmpYUYC7H3-CoSKRZDYwPROxUmXS7VaO07CUZa8UPm69hJKFI7w6fe7YMRkSuBndncFOmAxe7EM8GEEx_RmPzymQXsmBJJbiQ&amp;__tn__=-UK-R&amp;c[0]=AUDObhGzdIwhKo9Q3-AVYpwFqa6ie9QQJB-Ymraa8AkLv1zZEVe60E0DYjl_mig3vX3_eqDcD8gugZYCOAHuEF8PGmKqdezaGefLw9lFMYHRyxWUScI5xlW5XtF2akhh46FTQyJJpKG0aK-T1AzXfXd8Q3hWQubZJE5xRP-GWbihwrXPBpp65gnOoCrUUiLAUuuDZhGaNjOjdJH2r66K7HvkIQ\" rel=\"noopener\" role=\"link\" tabindex=\"0\" target=\"_blank\">https://www.usta.com/…/middlestates/hall-of-fame.html</a>",
+      "excerpt": "The 27th Middle States Hall of Fame Induction Dinner and Auction took place at Reading Country Club in Reading, Pa. on Thursday, October 29. The event raised nearly $27,000, with all proceeds…",
+      "featured_image": "media/2026/11/IMG_5463-scaled.jpeg",
+      "images": [
+        "media/2026/11/IMG_5463.jpeg"
+      ]
+    },
+    {
+      "id": 8838,
+      "slug": "happy-diwali-8",
+      "path": "/2026/11/08/happy-diwali-8/",
+      "date": "2026-11-08T19:11:52",
+      "title": "Happy Diwali!",
+      "categories": [
+        "news",
+        "social"
+      ],
+      "content": "<figure class=\"wp-block-image size-large\"><img alt=\"Festival of Lights\" decoding=\"async\" height=\"428\" loading=\"lazy\" src=\"{{media}}/2019/10/IMG_5042.jpg\" width=\"640\"/><figcaption class=\"wp-element-caption\">Festival of Lights</figcaption></figure>\n<p>As the festival of lights illuminates the world, may it bring peace, joy and serenity to your life.  Happy Diwali to all of members who are celebrating the festival of lights.</p>",
+      "excerpt": "Festival of Lights As the festival of lights illuminates the world, may it bring peace, joy and serenity to your life. Happy Diwali to all of members who are celebrating the festival of lights.",
+      "featured_image": "media/2019/10/IMG_5042.jpg",
+      "images": [
+        "media/2019/10/IMG_5042.jpg"
+      ]
+    },
+    {
+      "id": 8830,
+      "slug": "priority-registration-for-winter-session-starts-november-1st-2",
+      "path": "/2026/10/31/priority-registration-for-winter-session-starts-november-1st-2/",
+      "date": "2026-10-31T10:15:52",
+      "title": "Priority Registration for Winter Session Starts November 1st",
+      "categories": [
+        "adult",
+        "juniors",
+        "news"
+      ],
+      "content": "<figure class=\"wp-block-image size-large\"><img alt=\"Mailbox at Princeton Racquet Club\" decoding=\"async\" height=\"960\" loading=\"lazy\" src=\"{{media}}/2016/01/DSCF0286.jpg\" width=\"1280\"/><figcaption class=\"wp-element-caption\">News from Princeton Racquet Club</figcaption></figure>\n<p>Priority Registration begins November 1st for students enrolled in the fall session who wish to enroll for the same class (level/day/time) for the winter session.  Priority registration must be done through the front desk.  Open registration for new students or students wishing to change the class starts on November 15th and can be accepted online or through the front desk.  The winter session starts on January 4th.   Click <a href=\"https://drive.google.com/file/d/1vyo3Wt_wuR7oecHNAUE4jKQP6qWUty4M/view?usp=sharing\" rel=\"noopener\">here</a> for the latest fall/winter junior flyer and <a href=\"https://drive.google.com/file/d/1oHp6I6jPtBRjDz79c5LDixSUaHnFK-4j/view?usp=sharing\" rel=\"noopener\">here</a> for the latest fall/winter adult flyer.  It is not too late to join fall clinics (pending openings) and the rates will be prorated.  Private and small group lessons are also available.</p>",
+      "excerpt": "News from Princeton Racquet Club Priority Registration begins November 1st for students enrolled in the fall session who wish to enroll for the same class (level/day/time) for the winter session.…",
+      "featured_image": "media/2016/01/DSCF0286.jpg",
+      "images": [
+        "media/2016/01/DSCF0286.jpg"
+      ]
+    },
+    {
+      "id": 8821,
+      "slug": "congratulations-jersey-slammers-3",
+      "path": "/2026/10/25/congratulations-jersey-slammers-3/",
+      "date": "2026-10-25T17:05:05",
+      "title": "Congratulations, Jersey Slammers",
+      "categories": [
+        "adult",
+        "leagues",
+        "news",
+        "usta"
+      ],
+      "content": "<p><figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"900\" loading=\"lazy\" src=\"{{media}}/2026/10/IMG_6139.png\" width=\"1600\"/></figure>Congratulations to Captain Prasad Vointipenta and the Jersey Slammers team who earned 3rd place at the 3.5 40 and over USTA National League Championships in Alabama over the weekend.  The Slammers won 4 straight matches and competed in the semifinals today.  They lost to the eventual National Champions (Southern) and then defeated Florida for the 3rd place title.  Going 5-1 at Nationals is very exciting and quite an accomplishment.</p>",
+      "excerpt": "Congratulations to Captain Prasad Vointipenta and the Jersey Slammers team who earned 3rd place at the 3.5 40 and over USTA National League Championships in Alabama over the weekend. The Slammers…",
+      "featured_image": "media/2026/10/IMG_6139.png",
+      "images": [
+        "media/2026/10/IMG_6139.png"
+      ]
+    },
+    {
+      "id": 8811,
+      "slug": "prc-10-under-program-a-hit",
+      "path": "/2026/10/02/prc-10-under-program-a-hit/",
+      "date": "2026-10-02T20:28:43",
+      "title": "PRC 10 & under program a Hit",
+      "categories": [
+        "juniors"
+      ],
+      "content": "<p><figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2026/10/IMG_8371.jpeg\" width=\"1600\"/></figure>The 10 and under program at PRC is a huge hit.  Juniors are divided into the Hot Shots (4-6 yr), and then 6-8, 7-9 and 8-10 – each division with different balls and court dimensions. Our teaching professionals are certified in the 10 and under curriculum and are dedicated to teaching the proper FUNdamentals.  The kids are working so hard and having fun.  Today, Coach Scott started a Match Prep program, to start juniors with proper footwork, positioning, and scoring.  The program will continue on Fridays outside.  Coach Scott Greenwald has many footwork certifications and coached top junior and adult teams in Florida.  His passion is developing young juniors.  Please contact Scott or our other wonderful pros if you have questions.  </p>",
+      "excerpt": "The 10 and under program at PRC is a huge hit. Juniors are divided into the Hot Shots (4-6 yr), and then 6-8, 7-9 and 8-10 – each division with different balls and court dimensions. Our teaching…",
+      "featured_image": "media/2026/10/IMG_8371-scaled.jpeg",
+      "images": [
+        "media/2026/10/IMG_8371.jpeg"
+      ]
+    },
+    {
+      "id": 8788,
+      "slug": "adult-fall-program-information-available",
+      "path": "/2026/08/20/adult-fall-program-information-available/",
+      "date": "2026-08-20T10:33:56",
+      "title": "Adult Fall Program Information Available",
+      "categories": [
+        "adult",
+        "events",
+        "leagues",
+        "match-play",
+        "princeton-racquet-club",
+        "usta"
+      ],
+      "content": "<p><figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"427\" loading=\"lazy\" src=\"{{media}}/2026/08/6731e790-a303-41f8-b08f-87260abe15d2.jpg\" width=\"640\"/></figure>Registration for adult lessons and programs at Princeton Racquet Club is open.    PRC is recognized nationally and named a Premier Tennis Facility by the USTA Middle Section section for its commitment to offer quality instructional and competitive programming.  The fall session starts on September 8th and clinics and continues for 15 weeks.  Weather permitting, students can elect to go outside and play on the outdoor courts.</p>\n<p>Adults at PRC have a full selection of instructional, social and competitive programs for the fall/winter season.  Clinics are held for beginners – tournament level players.  Fun and high energy CardioTennis and Game Drills are offered daily.  Men and women looking for competitive opportunities can participate in USTA leagues, CJWTL and in house match plays.  Seasonal contract courts are available to rent.  For information regarding adult programs, click <a href=\"https://drive.google.com/file/d/1Xf9M3FT-TO3vgYFROiKrH0RmTkfQFYz4/view?usp=sharing\" rel=\"noopener\">here.</a></p>\n<p>PRC has a fully stocked pro shop including Babolat and Prince racquets, demo program, shoes, bags and accessories and stringing services.  Get your racquet tuned up with fresh strings and a new grip for the fall season.</p>\n<p>Registration is available online or visit the front desk for additional information and assistance.</p>",
+      "excerpt": "Registration for adult lessons and programs at Princeton Racquet Club is open. PRC is recognized nationally and named a Premier Tennis Facility by the USTA Middle Section section for its commitment…",
+      "featured_image": "media/2026/08/6731e790-a303-41f8-b08f-87260abe15d2.jpg",
+      "images": [
+        "media/2026/08/6731e790-a303-41f8-b08f-87260abe15d2.jpg"
+      ]
+    },
+    {
+      "id": 8775,
+      "slug": "register-now-for-fall-junior-programs",
+      "path": "/2026/08/20/register-now-for-fall-junior-programs/",
+      "date": "2026-08-20T10:03:47",
+      "title": "Register Now for Fall Junior Programs",
+      "categories": [
+        "juniors",
+        "news",
+        "princeton-racquet-club"
+      ],
+      "content": "<figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"2133\" loading=\"lazy\" src=\"{{media}}/2026/08/IMG_9150-1-3.jpeg\" width=\"1600\"/></figure>\n<p>Programming information for the fall session is available and registration is open.  Don’t forget to renew your Premier Membership (optional) before registering for clinics to receive your discount.</p>\n<p>Princeton Racquet Club is a premier USTA facility and is reputable for its commitment to excellence in teaching programs.  The junior program consists of several tracks:  10 and under,  Developmental (ages 11-17), Competitive (Future Stars, Tournament Training and High Performance, and the ACE Program (Prep, Performance and Elite).  New HP 8 and 10 and under programs and match plays will be led by Scott Greenwald.  Coach Kaptan Karsolia will continue to direct the Ace Programs.   PRC’s teaching professionals are certified and dedicated to teaching tennis and life lessons for juniors in a fun environment.  For a preview of the full line up of junior clinics, click <a href=\"https://drive.google.com/file/d/1lCc1JgSwKUKvDcenphAKE5tPj9wfFWP_/view?usp=sharing\" rel=\"noopener\">here</a>.</p>",
+      "excerpt": "Programming information for the fall session is available and registration is open. Don’t forget to renew your Premier Membership (optional) before registering for clinics to receive your discount.…",
+      "featured_image": "media/2026/08/IMG_9150-scaled.jpeg",
+      "images": [
+        "media/2026/08/IMG_9150-1-3.jpeg"
+      ]
+    },
+    {
+      "id": 8751,
+      "slug": "thank-you-nelson-and-maria",
+      "path": "/2026/07/23/thank-you-nelson-and-maria/",
+      "date": "2026-07-23T20:44:21",
+      "title": "Thank you Nelson and Maria!",
+      "categories": [
+        "uncategorized"
+      ],
+      "content": "<figure class=\"wp-block-gallery has-nested-images columns-3 is-cropped\"><figure class=\"wp-block-image size-large\"><img alt=\"Nelson and Maria Oliveira\" decoding=\"async\" height=\"2133\" loading=\"lazy\" src=\"{{media}}/2026/04/IMG_3513-scaled.jpeg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Nelson and Maria Oliveira</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2026/07/IMG_8649-scaled.jpeg\" width=\"1600\"/></figure><figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2026/07/IMG_8695-scaled.jpeg\" width=\"1600\"/></figure><figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"2133\" loading=\"lazy\" src=\"{{media}}/2026/07/IMG_8653-scaled.jpeg\" width=\"1600\"/></figure><figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"2133\" loading=\"lazy\" src=\"{{media}}/2026/07/IMG_8660-scaled.jpeg\" width=\"1600\"/></figure><figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"2133\" loading=\"lazy\" src=\"{{media}}/2026/07/IMG_8656-scaled.jpeg\" width=\"1600\"/></figure></figure>\n<p>Words cannot express the depth of gratitude and love we have for Nelson and Maria Oliveira. They have been responsible for making the club – inside and outside- beautiful for over 30 years. We wish you a happy and healthy retirement as you join your family in Portugal. Thanks to everyone who attended the tribute on Monday and signed the photo boards.</p>",
+      "excerpt": "Nelson and Maria Oliveira Words cannot express the depth of gratitude and love we have for Nelson and Maria Oliveira. They have been responsible for making the club – inside and outside- beautiful…",
+      "featured_image": "media/2026/04/IMG_3513-scaled.jpeg",
+      "images": [
+        "media/2026/04/IMG_3513-scaled.jpeg",
+        "media/2026/07/IMG_8649-scaled.jpeg",
+        "media/2026/07/IMG_8695-scaled.jpeg",
+        "media/2026/07/IMG_8653-scaled.jpeg",
+        "media/2026/07/IMG_8660-scaled.jpeg",
+        "media/2026/07/IMG_8656-scaled.jpeg"
+      ]
+    },
+    {
+      "id": 8747,
+      "slug": "july-4th-schedule",
+      "path": "/2026/07/04/july-4th-schedule/",
+      "date": "2026-07-04T07:12:46",
+      "title": "July 4th Schedule",
+      "categories": [
+        "news"
+      ],
+      "content": "<figure class=\"wp-block-image size-large\"><img alt=\"Auggie July 4th\" decoding=\"async\" height=\"354\" loading=\"lazy\" src=\"{{media}}/2016/07/IMG_9890.jpg\" width=\"354\"/><figcaption class=\"wp-element-caption\">Auggie says Wear Red White and Blue</figcaption></figure>\n<p>Happy 4th of July.  PRC will close at 11:00 am today.  All court reservations and adult and junior clinics will resume on Sunday as scheduled.  Have a wonderful 4th and remember all of those who sacrificed their lives for our freedom.  Don’t forget to watch Wimbledon!</p>",
+      "excerpt": "Auggie says Wear Red White and Blue Happy 4th of July. PRC will close at 11:00 am today. All court reservations and adult and junior clinics will resume on Sunday as scheduled. Have a wonderful 4th…",
+      "featured_image": "media/2016/07/IMG_9890.jpg",
+      "images": [
+        "media/2016/07/IMG_9890.jpg"
+      ]
+    },
+    {
+      "id": 8743,
+      "slug": "schools-out-for-summer-finally",
+      "path": "/2026/06/28/schools-out-for-summer-finally/",
+      "date": "2026-06-28T18:08:56",
+      "title": "School’s Out for Summer – Finally!",
+      "categories": [
+        "juniors"
+      ],
+      "content": "<figure class=\"wp-block-image size-large\"><img alt=\"Rainy Day Camp\" decoding=\"async\" height=\"1192\" loading=\"lazy\" src=\"{{media}}/2017/08/FullSizeRender-4.jpg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Rainy Day Camp</figcaption></figure>\n<p>School vacation is finally here for everyone.    Juniors can register for the very popular summer camp or junior clinics, which are offered on weekdays (between 4:00-6:30 pm) and on weekends.  Campers can register for mornings (9-noon), afternoon (1:00-4:00 pm) or all day session. Campers are assigned to 10 and under, Developmental (11-16) and Elite and camp is held indoors.  Multi week discounts available.   Our camp offers very personalized instruction with certified teaching professionals.  For a copy of the junior instructional clinics, click <a href=\"https://drive.google.com/file/d/1q4mdfRoexE_Az7D4HSTDxxKqlFxQRI9G/view?usp=sharing\" rel=\"noopener\">here</a>.   Registration for <a href=\"https://drive.google.com/file/d/1nBSUjS1SJP_xSlXSXoZr9caFQi7nyvMG/view?usp=sharing\" rel=\"noopener\">PRC Summer Camp</a> is open now, too.</p>",
+      "excerpt": "Rainy Day Camp School vacation is finally here for everyone. Juniors can register for the very popular summer camp or junior clinics, which are offered on weekdays (between 4:00-6:30 pm) and on…",
+      "featured_image": "media/2017/08/FullSizeRender-4-e1503095353718.jpg",
+      "images": [
+        "media/2017/08/FullSizeRender-4.jpg"
+      ]
+    },
+    {
+      "id": 8739,
+      "slug": "first-summer-junior-tournament-a-success",
+      "path": "/2026/06/28/first-summer-junior-tournament-a-success/",
+      "date": "2026-06-28T17:50:39",
+      "title": "First Summer Junior Tournament a Success!",
+      "categories": [
+        "juniors",
+        "tournaments"
+      ],
+      "content": "<figure class=\"wp-block-image size-large\"><img alt=\"Ava and Ella with Tournament Staff Sarvin and Kul\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2026/06/IMG_0857.jpeg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Ava and Ella with Tournament Staff Sarvin and Kul</figcaption></figure>\n<figure class=\"wp-block-image size-large\"><img alt=\"Maximo, Coach Kul and Beckett\" decoding=\"async\" height=\"2133\" loading=\"lazy\" src=\"{{media}}/2026/06/IMG_0876.jpeg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Maximo, Coach Kul and Beckett</figcaption></figure>\n<p>The first USTA junior tournament for the summer season was held this weekend in SR BG14. Shown with tournament staff, Coaches Kul and Sarvin, are champions Ava Popkin and Be Jett McIlwain and Finalists Ella Li and Maximo Aiquel. Thanks to all of the competitors and parents who demonstrated great sportsmanship. The next tournament will be held on July 11-12 BG 12 and 16 singles.</p>",
+      "excerpt": "Ava and Ella with Tournament Staff Sarvin and Kul Maximo, Coach Kul and Beckett The first USTA junior tournament for the summer season was held this weekend in SR BG14. Shown with tournament staff,…",
+      "featured_image": "media/2026/06/IMG_0857-scaled.jpeg",
+      "images": [
+        "media/2026/06/IMG_0857.jpeg",
+        "media/2026/06/IMG_0876.jpeg"
+      ]
+    },
+    {
+      "id": 8732,
+      "slug": "happy-15th-birthday-auggie",
+      "path": "/2026/06/01/happy-15th-birthday-auggie/",
+      "date": "2026-06-01T05:45:03",
+      "title": "Happy 15th Birthday,  Auggie",
+      "categories": [
+        "uncategorized"
+      ],
+      "content": "<p><figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"640\" loading=\"lazy\" src=\"{{media}}/2026/06/IMG_6658.jpeg\" width=\"433\"/></figure> <figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"2133\" loading=\"lazy\" src=\"{{media}}/2026/06/IMG_7391.jpg\" width=\"1600\"/></figure>We are so happy to wish Auggie, PRC”s favorite dog, a very happy 15th birthday.  Thanks to all of her friends, older and young, who shower her with love and pats.  We are so grateful to celebrate her after her recent health challenges.  She is definitely a miracle dog.</p>",
+      "excerpt": "We are so happy to wish Auggie, PRC”s favorite dog, a very happy 15th birthday. Thanks to all of her friends, older and young, who shower her with love and pats. We are so grateful to celebrate her…",
+      "featured_image": "media/2026/06/IMG_7391-scaled.jpg",
+      "images": [
+        "media/2026/06/IMG_6658.jpeg",
+        "media/2026/06/IMG_7391.jpg"
+      ]
+    },
+    {
+      "id": 8712,
+      "slug": "prc-memorial-day-open-results",
+      "path": "/2026/05/26/prc-memorial-day-open-results/",
+      "date": "2026-05-26T06:03:25",
+      "title": "PRC Memorial Day Open Results",
+      "categories": [
+        "adult",
+        "news",
+        "princeton-racquet-club",
+        "tournaments"
+      ],
+      "content": "<p>Congratulations to the Champions and Finalists of the PRC Memorial Day Open held over the weekend.  Special thanks to Daniel Chang, tournament director, his staff and all of the participants.   The level of competition and sportsmanship were high, despite the weather.</p>\n<figure class=\"wp-block-gallery has-nested-images columns-3 is-cropped\"><figure class=\"wp-block-image size-large\"><img alt=\"Alejandro Jacome (champion) and Jordan Chang (finalist), Men’s open singles\" decoding=\"async\" height=\"2133\" loading=\"lazy\" src=\"{{media}}/2026/05/MensOpen-scaled.jpeg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Alejandro Jacome (champion) and Jordan Chang (finalist), Men’s open singles</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Alejandro Jacome/Oleksandr Vysochenko (champions) and Joshua Bayete Miller/Omar Aboseada (finalists), Men’s open doubles\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2026/05/Mens-Open-Doubles-scaled.jpeg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Alejandro Jacome/Oleksandr Vysochenko (champions) and Joshua Bayete Miller/Omar Aboseada (finalists), Men’s open doubles</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Matthew Michibata, Men’s open singles semifinalist\" decoding=\"async\" height=\"2133\" loading=\"lazy\" src=\"{{media}}/2026/05/MensOpenSemi-scaled.jpeg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Matthew Michibata, Men’s open singles semifinalist</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Brett Winters, Men’s open singles semifinalist\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2026/05/Mens-Open-Semi-scaled.jpeg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Brett Winters, Men’s open singles semifinalist</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"John Graff (finalist) and Spencer Larson (champion), Men’s 4.5 singles\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2026/05/Womens-Open-scaled.jpeg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">John Graff (finalist) and Spencer Larson (champion), Men’s 4.5 singles</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"John Graff (finalist) and Spencer Larson (champion), Men’s 4.5 singles\" decoding=\"async\" height=\"2133\" loading=\"lazy\" src=\"{{media}}/2026/05/Mens4.5-scaled.jpeg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">John Graff (finalist) and Spencer Larson (champion), Men’s 4.5 singles</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Dave Jia Li (champion) and Jonathan Gill (finalist), Men’s 4.0 singles\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2026/05/Mens4.0-scaled.jpeg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Dave Jia Li (champion) and Jonathan Gill (finalist), Men’s 4.0 singles</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Yulin Liu, Women’s 3.5 Singles Champion\" decoding=\"async\" height=\"2133\" loading=\"lazy\" src=\"{{media}}/2026/05/Women3.5-scaled.jpeg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Yulin Liu, Women’s 3.5 Singles Champion</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Edward Silverbush (finalist) and Felix Hui (champion), Men’s 3.5 Singles\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2026/05/Men3.5-scaled.jpeg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Edward Silverbush (finalist) and Felix Hui (champion), Men’s 3.5 Singles</figcaption></figure></figure>",
+      "excerpt": "Congratulations to the Champions and Finalists of the PRC Memorial Day Open held over the weekend. Special thanks to Daniel Chang, tournament director, his staff and all of the participants. The…",
+      "featured_image": "media/2026/05/MensOpen-scaled.jpeg",
+      "images": [
+        "media/2026/05/MensOpen-scaled.jpeg",
+        "media/2026/05/Mens-Open-Doubles-scaled.jpeg",
+        "media/2026/05/MensOpenSemi-scaled.jpeg",
+        "media/2026/05/Mens-Open-Semi-scaled.jpeg",
+        "media/2026/05/Womens-Open-scaled.jpeg",
+        "media/2026/05/Mens4.5-scaled.jpeg",
+        "media/2026/05/Mens4.0-scaled.jpeg",
+        "media/2026/05/Women3.5-scaled.jpeg",
+        "media/2026/05/Men3.5-scaled.jpeg"
+      ]
+    },
+    {
+      "id": 8709,
+      "slug": "memorial-day-schedule-6",
+      "path": "/2026/05/25/memorial-day-schedule-6/",
+      "date": "2026-05-25T06:26:27",
+      "title": "Memorial Day Schedule",
+      "categories": [
+        "adult",
+        "juniors",
+        "tournaments"
+      ],
+      "content": "<figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"490\" loading=\"lazy\" src=\"{{media}}/2018/05/IMG_4597.jpg\" width=\"354\"/></figure>\n<p>Let us honor and salute the heroes who sacrificed for us.  We remember and are grateful.</p>\n<p>Schedule:  The club is open 6:30 am- 9:30 pm.  No adult and junior spring session clinics will be held today.  Outdoor courts are unplayable and not available as of this morning.  Indoor courts 1 and 2 are available.  Semi Final and Final Matches will be held for the PRC Memorial Day tournament today from 8:30 am – late afternoon.  Stop by and watch some awesome tennis.  Thanks to Dan Chang and his team for running such an exciting tournament despite rainy conditions.</p>",
+      "excerpt": "Let us honor and salute the heroes who sacrificed for us. We remember and are grateful. Schedule: The club is open 6:30 am- 9:30 pm. No adult and junior spring session clinics will be held today.…",
+      "featured_image": "media/2025/05/673A3883-scaled.jpg",
+      "images": [
+        "media/2018/05/IMG_4597.jpg"
+      ]
+    },
+    {
+      "id": 8702,
+      "slug": "junior-summer-and-camp-registration-open-now",
+      "path": "/2026/05/17/junior-summer-and-camp-registration-open-now/",
+      "date": "2026-05-17T18:27:48",
+      "title": "Junior Summer and Camp Registration Open Now",
+      "categories": [
+        "juniors",
+        "news"
+      ],
+      "content": "<p><figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2025/05/4E0FDC1F-822C-47F3-8363-D868D6718E7B_1_102_o.jpeg\" width=\"1600\"/></figure>The summer season starts June 22th and will be offered for 10 weeks (one week is for make ups).    Juniors can register for the very popular summer camp or junior clinics, which are offered on weekdays (between 4:00-6:30 pm) and on weekends.  The PRC junior program has three tracks:  10 and under, developmental and competitive.  The 10 and under is designed to provide a curriculum, red/orange/green low compression balls, smaller courts and net and smaller racquets for different age divisions within the 10 and under platform.  Children can start as Hot Shots (4-5 yrs) and continue through beginner – intermediate, advancing to the orange ball.  Beginners – Intermediate 11 – 17 years old use the green ball to help with stroke development, strategy and positioning.  The Competitive Track includes Future Stars (10 and under), HS Prep and Tournament Training (12, 14, 16) and High Performance and Elite. For a copy of the junior instructional clinics, click <a href=\"https://drive.google.com/file/d/1q4mdfRoexE_Az7D4HSTDxxKqlFxQRI9G/view?usp=sharing\" rel=\"noopener\">here</a>.   Registration for <a href=\"https://drive.google.com/file/d/1nBSUjS1SJP_xSlXSXoZr9caFQi7nyvMG/view?usp=sharing\" rel=\"noopener\">PRC Summer Camp</a> is open now, too.</p>",
+      "excerpt": "The summer season starts June 22th and will be offered for 10 weeks (one week is for make ups). Juniors can register for the very popular summer camp or junior clinics, which are offered on weekdays…",
+      "featured_image": "media/2025/05/4E0FDC1F-822C-47F3-8363-D868D6718E7B_1_102_o.jpeg",
+      "images": [
+        "media/2025/05/4E0FDC1F-822C-47F3-8363-D868D6718E7B_1_102_o.jpeg"
+      ]
+    },
+    {
+      "id": 8696,
+      "slug": "parent-child-tournament-special-evening",
+      "path": "/2026/05/17/parent-child-tournament-special-evening/",
+      "date": "2026-05-17T18:19:07",
+      "title": "Parent Child Tournament Special Evening",
+      "categories": [
+        "events",
+        "juniors",
+        "news",
+        "tournaments",
+        "usta"
+      ],
+      "content": "<p>Our Parent Child Tournament, held in celebration of National Tennis Month, was such a fun event. Points were so so exciting and the memories created by parents and children will be fondly remembered for many years. Look forward to another event in the future. Thanks to Coach Kul and all who participated.</p>\n<figure class=\"wp-block-gallery has-nested-images columns-3 is-cropped\"><figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"1024\" loading=\"lazy\" src=\"{{media}}/2026/05/362E1BB8-0C90-44CB-9217-5771AE171053_1_105_c.jpeg\" width=\"769\"/></figure><figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"1024\" loading=\"lazy\" src=\"{{media}}/2026/05/BF9CEE0B-8324-41C3-807C-C10E0414A1C7_1_105_c.jpeg\" width=\"769\"/></figure><figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"1024\" loading=\"lazy\" src=\"{{media}}/2026/05/0165932B-903A-42C6-803D-AB667730A6CD_1_105_c.jpeg\" width=\"769\"/></figure><figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"1024\" loading=\"lazy\" src=\"{{media}}/2026/05/83ED2D29-BC58-4904-8031-55A63DE69A14_1_105_c.jpeg\" width=\"769\"/></figure></figure>",
+      "excerpt": "Our Parent Child Tournament, held in celebration of National Tennis Month, was such a fun event. Points were so so exciting and the memories created by parents and children will be fondly remembered…",
+      "featured_image": "media/2026/05/362E1BB8-0C90-44CB-9217-5771AE171053_1_105_c.jpeg",
+      "images": [
+        "media/2026/05/362E1BB8-0C90-44CB-9217-5771AE171053_1_105_c.jpeg",
+        "media/2026/05/BF9CEE0B-8324-41C3-807C-C10E0414A1C7_1_105_c.jpeg",
+        "media/2026/05/0165932B-903A-42C6-803D-AB667730A6CD_1_105_c.jpeg",
+        "media/2026/05/83ED2D29-BC58-4904-8031-55A63DE69A14_1_105_c.jpeg"
+      ]
+    },
+    {
+      "id": 8685,
+      "slug": "prc-parent-child-tournament",
+      "path": "/2026/05/06/prc-parent-child-tournament/",
+      "date": "2026-05-06T05:57:54",
+      "title": "PRC Parent Child Tournament",
+      "categories": [
+        "events",
+        "juniors",
+        "news",
+        "social",
+        "tournaments",
+        "usta"
+      ],
+      "content": "<p><figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"180\" loading=\"lazy\" src=\"{{media}}/2024/04/Tennis-Month.jpeg\" width=\"192\"/></figure>In celebration of National Tennis Month, PRC will host a Parent Child tournament on Friday, May 15thth from 6:00-8:00 pm.   This is a fun, social event for parents and children to play and meet others.  Two divisions will be offered:  French Open (Children 12 and under + parent) or the Wimbledon Division (Children 12 and over + parent).    Please  register by clicking  <a href=\"https://playtennis.usta.com/princeton-racquet-club/EventsV2/Book/c600b335-7e7f-4b91-a7f4-1304fc6369fe\" rel=\"noopener\">here.    </a>If you have any questions, please email us at:  princetonracquetclub@gmail.com.</p>",
+      "excerpt": "In celebration of National Tennis Month, PRC will host a Parent Child tournament on Friday, May 15thth from 6:00-8:00 pm. This is a fun, social event for parents and children to play and meet…",
+      "featured_image": "media/2024/04/Tennis-Month.jpeg",
+      "images": [
+        "media/2024/04/Tennis-Month.jpeg"
+      ]
+    },
+    {
+      "id": 8677,
+      "slug": "extra-extra-pickleball",
+      "path": "/2026/04/29/extra-extra-pickleball/",
+      "date": "2026-04-29T05:37:31",
+      "title": "Extra! Extra!  Pickleball",
+      "categories": [
+        "adult",
+        "news",
+        "pickleball",
+        "social"
+      ],
+      "content": "<figure class=\"wp-block-gallery has-nested-images columns-3 is-cropped\"><figure class=\"wp-block-image size-large\"><img alt=\"Tuesday Supervised Men’s Play\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2026/04/IMG_3621-scaled.jpg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Tuesday Supervised Men’s Play</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"Tuesday’s Supervised Women\" decoding=\"async\" height=\"1130\" loading=\"lazy\" src=\"{{media}}/2026/04/IMG_3620.jpg\" width=\"1284\"/><figcaption class=\"wp-element-caption\">Tuesday’s Supervised Women</figcaption></figure></figure>\n<p>By popular demand!   Pickleball supervised and open play sessions are being added to the popular weekday morning offerings.  Check the latest pickleball page for new weeknight and weekend events.   The Tuesday, Thursday and Friday 9:30 am sessions are usually full – so sign up early to get a spot.  Contact Judy Vogt if interested.  Paddles available.</p>",
+      "excerpt": "Tuesday Supervised Men’s Play Tuesday’s Supervised Women By popular demand! Pickleball supervised and open play sessions are being added to the popular weekday morning offerings. Check the latest…",
+      "featured_image": "media/2026/04/IMG_3621-scaled.jpg",
+      "images": [
+        "media/2026/04/IMG_3621-scaled.jpg",
+        "media/2026/04/IMG_3620.jpg"
+      ]
+    },
+    {
+      "id": 8670,
+      "slug": "opening-day-for-monday-match-play",
+      "path": "/2026/04/14/opening-day-for-monday-match-play/",
+      "date": "2026-04-14T07:13:29",
+      "title": "Opening Day for Monday Match Play",
+      "categories": [
+        "adult",
+        "leagues",
+        "match-play",
+        "social",
+        "usta"
+      ],
+      "content": "<figure class=\"wp-block-gallery has-nested-images columns-3 is-cropped\"><figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2026/04/IMG_3504-scaled.jpeg\" width=\"1600\"/></figure><figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2026/04/IMG_3505-scaled.jpeg\" width=\"1600\"/></figure><figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"768\" loading=\"lazy\" src=\"{{media}}/2026/04/F965E15A-4766-4309-9252-88A0AD9C3B0A_1_105_c.jpeg\" width=\"1024\"/></figure><figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2026/04/IMG_3507-scaled.jpeg\" width=\"1600\"/></figure></figure>\n<p>We had one of the best “first” days of match plays yesterday on the clay courts.  Great points and playing conditions.  The weather forecast this week is super.  Spring drills start on Monday and match plays/Fed Cup (women’s doubles – 3.0-4.0) will be offered on Mondays and Fridays.  Contact Cos or register for a spot on CourtReserve.  Men’s Doubles is offered on Fridays 2:30-4:00 (contact Coach Mansour).</p>",
+      "excerpt": "We had one of the best “first” days of match plays yesterday on the clay courts. Great points and playing conditions. The weather forecast this week is super. Spring drills start on Monday and match…",
+      "featured_image": "media/2026/04/IMG_3507-scaled.jpeg",
+      "images": [
+        "media/2026/04/IMG_3504-scaled.jpeg",
+        "media/2026/04/IMG_3505-scaled.jpeg",
+        "media/2026/04/F965E15A-4766-4309-9252-88A0AD9C3B0A_1_105_c.jpeg",
+        "media/2026/04/IMG_3507-scaled.jpeg"
+      ]
+    },
+    {
+      "id": 8668,
+      "slug": "clay-courts-are-open-2",
+      "path": "/2026/04/14/clay-courts-are-open-2/",
+      "date": "2026-04-14T07:07:02",
+      "title": "Clay Courts are Open",
+      "categories": [
+        "adult",
+        "news"
+      ],
+      "content": "<figure class=\"wp-block-image size-large\"><img alt=\"Nelson and Maria Oliveira\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2026/04/IMG_3513.jpeg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Nelson and Maria Oliveira</figcaption></figure>\n<p>The clay courts are open and getting rave reviews, despite the long, cold winter.  We owe it all to Nelson and Maria Oliveira, who worked tirelessly removing the old clay, laying 12 tons of new clay and rolling and setting up the courts.  We are so grateful to you.  Reservations for the clay and hard courts can be made by calling the front desk or reserving a court on our CourtReserve App.  The indoor courts are also available.</p>",
+      "excerpt": "Nelson and Maria Oliveira The clay courts are open and getting rave reviews, despite the long, cold winter. We owe it all to Nelson and Maria Oliveira, who worked tirelessly removing the old clay,…",
+      "featured_image": "media/2026/04/IMG_3513-scaled.jpeg",
+      "images": [
+        "media/2026/04/IMG_3513.jpeg"
+      ]
+    },
+    {
+      "id": 8666,
+      "slug": "great-start-for-usta-league-teams",
+      "path": "/2026/04/14/great-start-for-usta-league-teams/",
+      "date": "2026-04-14T07:01:15",
+      "title": "Great Start for USTA League Teams",
+      "categories": [
+        "adult",
+        "leagues",
+        "news",
+        "usta"
+      ],
+      "content": "<figure class=\"wp-block-gallery has-nested-images columns-3 is-cropped\"><figure class=\"wp-block-image size-large\"><img alt=\"Jersey Aces\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2026/04/IMG_3499-1-scaled.jpeg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Jersey Aces</figcaption></figure><figure class=\"wp-block-image size-large\"><img alt=\"PRC Slammers\" decoding=\"async\" height=\"1200\" loading=\"lazy\" src=\"{{media}}/2026/04/IMG_3487-scaled.jpeg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">PRC Slammers</figcaption></figure></figure>\n<p>The Jersey Aces and PRC Slammers were two of the 28 men’s teams that competed in the first weekend of USTA Adult League season at PRC. The weather was sunny and dry, the courts played great and it was wonderful to see so many teammates reunite again. Thanks to Amy, USTA League Coordinator, and all of the captains for making league play possible. PRC is happy to provide the courts so that so many adults can compete and socialize. Good luck to the women’s teams that start this week.  If you are interested in joining a team, please email your name, level and age to princetonracquetclub@gmail.com.</p>",
+      "excerpt": "Jersey Aces PRC Slammers The Jersey Aces and PRC Slammers were two of the 28 men’s teams that competed in the first weekend of USTA Adult League season at PRC. The weather was sunny and dry, the…",
+      "featured_image": "media/2026/04/IMG_3487-scaled.jpeg",
+      "images": [
+        "media/2026/04/IMG_3499-1-scaled.jpeg",
+        "media/2026/04/IMG_3487-scaled.jpeg"
+      ]
+    },
+    {
+      "id": 8653,
+      "slug": "best-wishes-nataliya",
+      "path": "/2026/03/22/best-wishes-nataliya/",
+      "date": "2026-03-22T17:41:00",
+      "title": "Best Wishes, Nataliya",
+      "categories": [
+        "news"
+      ],
+      "content": "<p><figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"640\" loading=\"lazy\" src=\"{{media}}/2026/03/IMG_3318.jpeg\" width=\"362\"/></figure>Best wishes to Nataliya Ross, who worked her final Sunday morning at the front desk today. Nataliya leaves on Tuesday for training in the Air Force National Guard in TX. Thank you for your contributions and friendship to everyone at PRC. We will miss you and look forward to your return.</p>",
+      "excerpt": "Best wishes to Nataliya Ross, who worked her final Sunday morning at the front desk today. Nataliya leaves on Tuesday for training in the Air Force National Guard in TX. Thank you for your…",
+      "featured_image": "media/2026/03/IMG_3318.jpeg",
+      "images": [
+        "media/2026/03/IMG_3318.jpeg"
+      ]
+    },
+    {
+      "id": 8648,
+      "slug": "tennis-friends-are-always-close",
+      "path": "/2026/03/10/tennis-friends-are-always-close/",
+      "date": "2026-03-10T18:15:29",
+      "title": "Tennis Friends are Always Close",
+      "categories": [
+        "news",
+        "social"
+      ],
+      "content": "<p><figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"1129\" loading=\"lazy\" src=\"{{media}}/2026/03/Image.jpeg\" width=\"1600\"/></figure>So many of you will be happy that Hanako wrote today.  It has been six months since she returned to Japan.  We have so many friends around the world and so many who now reside in Japan.  Hanako had a PRC reunion:  shown are Rie, Eri, Chiyoko, Wakae, Hanako and Miyuki.  Love to all.</p>",
+      "excerpt": "So many of you will be happy that Hanako wrote today. It has been six months since she returned to Japan. We have so many friends around the world and so many who now reside in Japan. Hanako had a…",
+      "featured_image": "media/2026/03/Image-scaled.jpeg",
+      "images": [
+        "media/2026/03/Image.jpeg"
+      ]
+    },
+    {
+      "id": 8628,
+      "slug": "spring-registration-starts-march-1st",
+      "path": "/2026/02/26/spring-registration-starts-march-1st/",
+      "date": "2026-02-26T06:12:22",
+      "title": "Spring Registration Starts March 1st",
+      "categories": [
+        "adult",
+        "juniors",
+        "leagues",
+        "match-play",
+        "news",
+        "usta"
+      ],
+      "content": "<p><figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"620\" loading=\"lazy\" src=\"{{media}}/2016/01/photo.jpg\" width=\"698\"/></figure>The Spring session for junior and adult clinics will begin on April 20th and will be conducted for 9 weeks.   PRC offers a full array of programs for juniors:  10 and under, developmental (beginner- intermediate 11-17 years) and competitive (Future Stars, Tournament Training 12, 14, 16 and under and ACE/High Performance).  For a full listing Junior programs, click <a href=\"https://drive.google.com/file/d/1sq6MjDXot0O0HHw-WJkj0zV13KW8PvD-/view?usp=sharing\" rel=\"noopener\">here.  </a> Private and small group lessons are also available.  Register <a href=\"{{base}}/\">www.princetonracquetclub.com</a> or at the PRC front desk.</p>\n<p>Spring programming information for adults is available.  Clinics will be offered indoors, as well as, on our beautiful outdoor hard and clay courts.  Instructional clinics are available for beginners through tournament level players during the day time, evenings and weekends.  Social singles and doubles league play with coaching supervision is very popular.  For a full list of instructional, social and competitive programs click adult spring <a href=\"https://drive.google.com/file/d/1aQm1KPbIbg7IJu5snTIt8kHZVc9uWBwg/view?usp=sharing\" rel=\"noopener\">here</a><a href=\"https://drive.google.com/file/d/1BR8K_K05OyP-BM-FUf7ejlaxwrmVK5By/view?usp=sharing\" rel=\"noopener\">.</a></p>\n<p>To register, go to <a href=\"{{base}}/\">www.princetonracquetclub.com</a> and select the blue Register here… button.</p>\n<p>PRC is a proud to be a Premier USTA League Tennis Provider and will host over 20 women’s teams (2.5-4.5) and 36 men’s teams (3.0-4.5) starting in April.  Thank you to all of our wonderful team captains for their dedication and leadership.  If you would like to join an USTA League team, please email your contact information, level, age division and availability to <a href=\"mailto:princetonracquetclub@gmail.com\">princetonracquetclub@gmail.com</a>.</p>",
+      "excerpt": "The Spring session for junior and adult clinics will begin on April 20th and will be conducted for 9 weeks. PRC offers a full array of programs for juniors: 10 and under, developmental (beginner-…",
+      "featured_image": "media/2016/01/photo.jpg",
+      "images": [
+        "media/2016/01/photo.jpg"
+      ]
+    },
+    {
+      "id": 8623,
+      "slug": "prc-will-open-tuesday-11-am",
+      "path": "/2026/02/24/prc-will-open-tuesday-11-am/",
+      "date": "2026-02-24T09:22:33",
+      "title": "PRC Will Open Tuesday 11 am",
+      "categories": [
+        "adult",
+        "juniors",
+        "news"
+      ],
+      "content": "<figure class=\"wp-block-image size-large\"><img alt=\"Yay – the club is open!\" decoding=\"async\" height=\"2133\" loading=\"lazy\" src=\"{{media}}/2016/12/img_0601-1.jpg\" width=\"1600\"/><figcaption class=\"wp-element-caption\">Yay – the club is open!</figcaption></figure>\n<p>PRC is Powerful again – thanks to the fire department and PSE&amp;G team for their hard work.  The club will open on Tuesday 11 am.  All junior and adult clinics, contracts and reservations will resume as scheduled.  Court time is available – call 732-329-6200 for our deskperson or make a reservation on CourtReserve.  Drive safely.</p>",
+      "excerpt": "Yay – the club is open! PRC is Powerful again – thanks to the fire department and PSE&G team for their hard work. The club will open on Tuesday 11 am. All junior and adult clinics, contracts and…",
+      "featured_image": "media/2016/12/img_0601-1.jpg",
+      "images": [
+        "media/2016/12/img_0601-1.jpg"
+      ]
+    },
+    {
+      "id": 8618,
+      "slug": "monday-prc-will-remain-closed",
+      "path": "/2026/02/23/monday-prc-will-remain-closed/",
+      "date": "2026-02-23T10:32:04",
+      "title": "Tuesday UPdate",
+      "categories": [
+        "news"
+      ],
+      "content": "<figure class=\"wp-block-image size-large\"><img alt=\"\" decoding=\"async\" height=\"640\" loading=\"lazy\" src=\"{{media}}/2026/02/View-recent-photos-1.png\" width=\"451\"/></figure>Tuesday morning UPdate:  We are still waiting for the power to be restored.  PS&amp;G worked long hours yesterday.  We hope that we can be operational early morning.  Check back here for updates.\n\nIn our first winter of owning PRC, we experienced the blizzard of ‘96. Now, during our 30th anniversary year, we are having another blizzard. For those who heard that there was a fire at the club this morning, a tree fell on a wire and caused a fire away from the building.  We are waiting for the power to be restored.  Thanks to the Fire Department and PSE&amp;G.  PRC will remain closed today.   Everyone stay safe and warm.",
+      "excerpt": "Tuesday morning UPdate: We are still waiting for the power to be restored. PS&G worked long hours yesterday. We hope that we can be operational early morning. Check back here for updates. In our…",
+      "featured_image": "media/2017/03/IMG_3959.jpg",
+      "images": [
+        "media/2026/02/View-recent-photos-1.png"
+      ]
+    }
+  ]
+}

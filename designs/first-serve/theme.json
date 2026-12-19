@@ -1,0 +1,58 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "palette": [
+        {"slug": "base", "name": "Cream", "color": "#FFF8EC"},
+        {"slug": "surface", "name": "White", "color": "#FFFFFF"},
+        {"slug": "contrast", "name": "Ink", "color": "#1F3347"},
+        {"slug": "muted", "name": "Muted ink", "color": "#51657A"},
+        {"slug": "sky", "name": "Sky", "color": "#CFEBFA"},
+        {"slug": "sky-deep", "name": "Deep sky", "color": "#1B6FA8"},
+        {"slug": "sun", "name": "Sun", "color": "#FFC83D"},
+        {"slug": "sun-soft", "name": "Soft sun", "color": "#FFF0BF"},
+        {"slug": "coral", "name": "Coral", "color": "#D63F2B"},
+        {"slug": "coral-soft", "name": "Soft coral", "color": "#FFE0D9"},
+        {"slug": "court", "name": "Court green", "color": "#1F6B45"},
+        {"slug": "court-soft", "name": "Soft green", "color": "#DDF0E3"},
+        {"slug": "line", "name": "Line", "color": "#EADFC8"}
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {"slug": "heading", "name": "Heading", "fontFamily": "'Baloo 2', 'Nunito', system-ui, sans-serif"},
+        {"slug": "body", "name": "Body", "fontFamily": "'Nunito Sans', system-ui, sans-serif"}
+      ],
+      "fontSizes": [
+        {"slug": "small", "name": "Small", "size": "0.875rem"},
+        {"slug": "medium", "name": "Medium", "size": "1.0625rem"},
+        {"slug": "large", "name": "Large", "size": "1.25rem", "fluid": {"min": "1.125rem", "max": "1.375rem"}},
+        {"slug": "x-large", "name": "XL", "size": "2rem", "fluid": {"min": "1.75rem", "max": "2.5rem"}},
+        {"slug": "xx-large", "name": "XXL", "size": "3.5rem", "fluid": {"min": "2.5rem", "max": "4.25rem"}}
+      ]
+    },
+    "spacing": {
+      "spacingSizes": [
+        {"slug": "20", "name": "2", "size": "0.5rem"},
+        {"slug": "30", "name": "3", "size": "0.75rem"},
+        {"slug": "40", "name": "4", "size": "1rem"},
+        {"slug": "50", "name": "5", "size": "1.5rem"},
+        {"slug": "60", "name": "6", "size": "2rem"},
+        {"slug": "70", "name": "7", "size": "3rem"},
+        {"slug": "80", "name": "8", "size": "5rem", "fluid": false}
+      ]
+    },
+    "shadow": {"presets": [
+      {"slug": "soft", "name": "Soft", "shadow": "0 2px 4px rgba(31,51,71,.06), 0 10px 28px rgba(31,51,71,.10)"},
+      {"slug": "lift", "name": "Lift", "shadow": "0 4px 8px rgba(31,51,71,.08), 0 18px 40px rgba(31,51,71,.16)"}
+    ]},
+    "layout": {"contentSize": "760px", "wideSize": "1200px"}
+  },
+  "styles": {
+    "color": {"background": "var(--wp--preset--color--base)", "text": "var(--wp--preset--color--contrast)"},
+    "typography": {"fontFamily": "var(--wp--preset--font-family--body)", "fontSize": "var(--wp--preset--font-size--medium)", "lineHeight": "1.65"},
+    "elements": {"heading": {"typography": {"fontFamily": "var(--wp--preset--font-family--heading)", "lineHeight": "1.12"}}}
+  }
+}
