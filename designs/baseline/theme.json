@@ -1,0 +1,58 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "palette": [
+        {"slug": "paper", "name": "Paper", "color": "#f6f5f0"},
+        {"slug": "paper-deep", "name": "Paper deep", "color": "#ebe9e1"},
+        {"slug": "ink", "name": "Ink", "color": "#0c0c0b"},
+        {"slug": "graphite", "name": "Graphite", "color": "#55554f"},
+        {"slug": "signal", "name": "Signal red", "color": "#d3180d"},
+        {"slug": "white", "name": "White", "color": "#ffffff"}
+      ]
+    },
+    "typography": {
+      "fluid": true,
+      "fontFamilies": [
+        {"slug": "display", "name": "Inter Tight", "fontFamily": "\"Inter Tight\", \"Helvetica Neue\", Arial, sans-serif"},
+        {"slug": "body", "name": "Inter Tight body", "fontFamily": "\"Inter Tight\", \"Helvetica Neue\", Arial, sans-serif"},
+        {"slug": "serif", "name": "Instrument Serif", "fontFamily": "\"Instrument Serif\", Georgia, \"Times New Roman\", serif"}
+      ],
+      "fontSizes": [
+        {"slug": "small", "name": "Small", "size": "0.8125rem"},
+        {"slug": "medium", "name": "Medium", "size": "1.0625rem"},
+        {"slug": "large", "name": "Large", "size": "1.375rem", "fluid": {"min": "1.2rem", "max": "1.5rem"}},
+        {"slug": "x-large", "name": "X-Large", "size": "2.25rem", "fluid": {"min": "1.75rem", "max": "2.5rem"}},
+        {"slug": "xx-large", "name": "XX-Large", "size": "4.5rem", "fluid": {"min": "2.5rem", "max": "5rem"}},
+        {"slug": "display", "name": "Display", "size": "9rem", "fluid": {"min": "3rem", "max": "10rem"}}
+      ]
+    },
+    "spacing": {
+      "units": ["px", "rem", "%", "vw"],
+      "spacingSizes": [
+        {"slug": "20", "name": "2XS", "size": "0.5rem"},
+        {"slug": "30", "name": "XS", "size": "0.75rem"},
+        {"slug": "40", "name": "S", "size": "1rem"},
+        {"slug": "50", "name": "M", "size": "1.5rem"},
+        {"slug": "60", "name": "L", "size": "2.5rem"},
+        {"slug": "70", "name": "XL", "size": "4rem"},
+        {"slug": "80", "name": "2XL", "size": "7rem"}
+      ]
+    },
+    "layout": {"contentSize": "46rem", "wideSize": "96rem"},
+    "custom": {
+      "hairline": "1px solid rgba(12, 12, 11, 0.22)",
+      "gutter": "1.5rem"
+    }
+  },
+  "styles": {
+    "color": {"background": "var(--wp--preset--color--paper)", "text": "var(--wp--preset--color--ink)"},
+    "typography": {"fontFamily": "var(--wp--preset--font-family--body)", "fontSize": "var(--wp--preset--font-size--medium)", "lineHeight": "1.5"},
+    "elements": {
+      "link": {"color": {"text": "var(--wp--preset--color--ink)"}},
+      "heading": {"typography": {"fontFamily": "var(--wp--preset--font-family--display)", "fontWeight": "700", "lineHeight": "1"}}
+    }
+  }
+}

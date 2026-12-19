@@ -1,0 +1,67 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "palette": [
+        {"slug": "base", "name": "Chalk", "color": "#f7f6f0"},
+        {"slug": "white", "name": "White", "color": "#ffffff"},
+        {"slug": "contrast", "name": "Ink", "color": "#0e1d17"},
+        {"slug": "court", "name": "Court Green", "color": "#0f5a43"},
+        {"slug": "court-deep", "name": "Court Deep", "color": "#08362a"},
+        {"slug": "court-light", "name": "Court Light", "color": "#2c8a68"},
+        {"slug": "sky", "name": "Sky", "color": "#8dd0f6"},
+        {"slug": "sky-deep", "name": "Sky Deep", "color": "#15689f"},
+        {"slug": "clay", "name": "Soft Clay", "color": "#e39b6d"},
+        {"slug": "clay-deep", "name": "Clay Deep", "color": "#a94b22"},
+        {"slug": "line", "name": "Line", "color": "#dcdbd0"},
+        {"slug": "muted", "name": "Muted", "color": "#4d5b54"}
+      ]
+    },
+    "typography": {
+      "fluid": true,
+      "fontFamilies": [
+        {"slug": "display", "name": "Outfit", "fontFamily": "Outfit, 'Avenir Next', 'Segoe UI', system-ui, sans-serif"},
+        {"slug": "body", "name": "Outfit Body", "fontFamily": "Outfit, 'Avenir Next', 'Segoe UI', system-ui, sans-serif"},
+        {"slug": "mono", "name": "JetBrains Mono", "fontFamily": "'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace"}
+      ],
+      "fontSizes": [
+        {"slug": "x-small", "name": "XS", "size": "0.75rem"},
+        {"slug": "small", "name": "Small", "size": "0.875rem"},
+        {"slug": "medium", "name": "Medium", "size": "1.0625rem"},
+        {"slug": "large", "name": "Large", "size": "1.375rem", "fluid": {"min": "1.2rem", "max": "1.5rem"}},
+        {"slug": "x-large", "name": "XL", "size": "2rem", "fluid": {"min": "1.6rem", "max": "2.4rem"}},
+        {"slug": "xx-large", "name": "XXL", "size": "3.25rem", "fluid": {"min": "2.1rem", "max": "3.6rem"}},
+        {"slug": "huge", "name": "Huge", "size": "5.5rem", "fluid": {"min": "2.9rem", "max": "6rem"}}
+      ]
+    },
+    "spacing": {
+      "spacingSizes": [
+        {"slug": "20", "name": "2", "size": "0.5rem"},
+        {"slug": "30", "name": "3", "size": "0.75rem"},
+        {"slug": "40", "name": "4", "size": "1rem"},
+        {"slug": "50", "name": "5", "size": "1.5rem"},
+        {"slug": "60", "name": "6", "size": "2rem"},
+        {"slug": "70", "name": "7", "size": "3rem"},
+        {"slug": "80", "name": "8", "size": "5rem"}
+      ]
+    },
+    "shadow": {
+      "presets": [
+        {"slug": "soft", "name": "Soft", "shadow": "0 1px 2px rgba(8,54,42,.06), 0 10px 30px rgba(8,54,42,.08)"},
+        {"slug": "lift", "name": "Lift", "shadow": "0 2px 4px rgba(8,54,42,.08), 0 24px 50px rgba(8,54,42,.16)"}
+      ]
+    },
+    "layout": {"contentSize": "760px", "wideSize": "1240px"}
+  },
+  "styles": {
+    "color": {"background": "var(--wp--preset--color--base)", "text": "var(--wp--preset--color--contrast)"},
+    "typography": {"fontFamily": "var(--wp--preset--font-family--body)", "fontSize": "var(--wp--preset--font-size--medium)", "lineHeight": "1.65"},
+    "elements": {
+      "link": {"color": {"text": "var(--wp--preset--color--sky-deep)"}},
+      "heading": {"typography": {"fontFamily": "var(--wp--preset--font-family--display)", "fontWeight": "600", "lineHeight": "1.1"}},
+      "button": {"color": {"background": "var(--wp--preset--color--clay)", "text": "var(--wp--preset--color--court-deep)"}, "border": {"radius": "999px"}}
+    }
+  }
+}

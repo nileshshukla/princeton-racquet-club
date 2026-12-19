@@ -479,14 +479,15 @@ def sync_media() -> None:
 
 def build_gallery(designs: list[str]) -> None:
     cards = []
-    for d in designs:
-        meta = json.loads((DESIGNS / d / "meta.json").read_text())
+    metas = {d: json.loads((DESIGNS / d / "meta.json").read_text()) for d in designs}
+    for d in sorted(designs, key=lambda d: metas[d].get("number", 99)):
+        meta = metas[d]
         shot = f"{BASE}/gallery/{d}.jpg"
         cards.append(
             f"""<a class="card" href="{BASE}/{d}/"><img src="{shot}" alt="" loading="lazy"><div><span class="n">Concept {meta.get('number','')}</span><h2>{esc(meta['name'])}</h2><p>{esc(meta.get('tagline',''))}</p></div></a>"""
         )
     page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">{NOINDEX}
-<title>Princeton Racquet Club: six website concepts</title>
+<title>Princeton Racquet Club: website concepts</title>
 <style>
 body{{margin:0;font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;background:#f4f4f1;color:#1b1b1b}}
 header{{max-width:1200px;margin:0 auto;padding:56px 24px 24px}}h1{{font-size:clamp(28px,4vw,44px);margin:0 0 8px;letter-spacing:-.02em}}
@@ -497,8 +498,8 @@ header p{{margin:0;color:#555;max-width:720px}}
 .card div{{padding:16px 20px 20px}}.card h2{{margin:2px 0 4px;font-size:20px}}.card p{{margin:0;color:#555;font-size:14px}}.n{{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:#2f6b3a;font-weight:600}}
 footer{{max-width:1200px;margin:0 auto;padding:24px 24px 64px;color:#777;font-size:13px}}
 </style></head><body>
-<header><h1>Princeton Racquet Club: six website concepts</h1>
-<p>Each concept uses the club's real content: pages, recent news, photos, rates and CourtReserve links. Built to convert into a WordPress block theme.</p></header>
+<header><h1>Princeton Racquet Club: website concepts</h1>
+<p>Concepts 1 to 6 are content-first layouts; 7 to 10 add live motion and interaction. Each concept uses the club's real content: pages, recent news, photos, rates and CourtReserve links. Built to convert into a WordPress block theme.</p></header>
 <section class="grid">{''.join(cards)}</section>
 <footer>Concept preview, not the official club website. Live site: <a href="https://www.princetonracquetclub.com/">princetonracquetclub.com</a>.</footer>
 </body></html>"""

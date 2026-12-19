@@ -5,6 +5,8 @@
 # Mobile: scripts/shot.sh /rally/ /tmp/rally-mobile.png 390 2400
 # Headless Chrome will not size a window under ~500px, so narrow widths are
 # rendered in an iframe of exactly that width (output image is 520px wide).
+# REDUCED=1 scripts/shot.sh ... forces prefers-reduced-motion (final, static state).
+# WAIT=ms sets how long the page runs before capture (default 15000 virtual ms).
 PORT="${PRC_PORT:-8765}"
 P="$1"; OUT="$2"; W="${3:-1440}"; H="${4:-2400}"
 URL="http://localhost:$PORT/princeton-racquet-club$P"
@@ -15,7 +17,7 @@ if [ "$W" -lt 520 ]; then
   URL="file://$WRAP"; WIN=520
 fi
 "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --disable-gpu --hide-scrollbars \
-  --user-data-dir="$(mktemp -d)" --run-all-compositor-stages-before-draw --virtual-time-budget=15000 \
+  --user-data-dir="$(mktemp -d)" --run-all-compositor-stages-before-draw --virtual-time-budget="${WAIT:-15000}" ${REDUCED:+--force-prefers-reduced-motion} \
   --blink-settings=lazyLoadEnabled=false --window-size="$WIN,$H" \
   --screenshot="$OUT" "$URL" >/dev/null 2>&1
 echo "$OUT"

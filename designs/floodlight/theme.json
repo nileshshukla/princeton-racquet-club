@@ -1,0 +1,67 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "palette": [
+        {"slug": "night", "name": "Night", "color": "#060a13"},
+        {"slug": "deep", "name": "Deep", "color": "#0b1220"},
+        {"slug": "panel", "name": "Panel", "color": "#111a2c"},
+        {"slug": "panel-raised", "name": "Panel raised", "color": "#17223a"},
+        {"slug": "line", "name": "Line", "color": "#263552"},
+        {"slug": "text", "name": "Text", "color": "#e9eef8"},
+        {"slug": "muted", "name": "Muted", "color": "#a3b0c8"},
+        {"slug": "floodlight", "name": "Floodlight", "color": "#fff1d6"},
+        {"slug": "amber", "name": "Amber", "color": "#ffb547"},
+        {"slug": "ball", "name": "Ball green", "color": "#c6ff3a"}
+      ],
+      "gradients": [
+        {"slug": "night-fade", "name": "Night fade", "gradient": "linear-gradient(180deg, #0b1220 0%, #060a13 100%)"},
+        {"slug": "lamp", "name": "Lamp", "gradient": "linear-gradient(135deg, #ffb547 0%, #c6ff3a 100%)"}
+      ]
+    },
+    "typography": {
+      "fluid": true,
+      "fontFamilies": [
+        {"slug": "display", "name": "Syne", "fontFamily": "Syne, 'Avenir Next', system-ui, sans-serif"},
+        {"slug": "body", "name": "Manrope", "fontFamily": "Manrope, system-ui, -apple-system, 'Segoe UI', sans-serif"}
+      ],
+      "fontSizes": [
+        {"slug": "small", "name": "Small", "size": "0.875rem"},
+        {"slug": "medium", "name": "Medium", "size": "1.0625rem"},
+        {"slug": "large", "name": "Large", "size": "1.375rem", "fluid": {"min": "1.125rem", "max": "1.375rem"}},
+        {"slug": "x-large", "name": "XL", "size": "2.5rem", "fluid": {"min": "1.75rem", "max": "2.5rem"}},
+        {"slug": "xx-large", "name": "XXL", "size": "4rem", "fluid": {"min": "2.25rem", "max": "4rem"}},
+        {"slug": "display", "name": "Display", "size": "7rem", "fluid": {"min": "3rem", "max": "7rem"}}
+      ]
+    },
+    "spacing": {
+      "units": ["px", "rem", "%", "vw"],
+      "spacingSizes": [
+        {"slug": "20", "name": "2XS", "size": "0.5rem"},
+        {"slug": "30", "name": "XS", "size": "0.75rem"},
+        {"slug": "40", "name": "S", "size": "1rem"},
+        {"slug": "50", "name": "M", "size": "1.5rem"},
+        {"slug": "60", "name": "L", "size": "2.25rem"},
+        {"slug": "70", "name": "XL", "size": "3.5rem"},
+        {"slug": "80", "name": "2XL", "size": "clamp(3.5rem, 8vw, 7rem)"}
+      ]
+    },
+    "shadow": {
+      "presets": [
+        {"slug": "glow", "name": "Glow", "shadow": "0 0 0 1px rgba(255,181,71,.25), 0 10px 40px rgba(255,181,71,.18)"},
+        {"slug": "deep", "name": "Deep", "shadow": "0 24px 60px rgba(0,0,0,.55)"}
+      ]
+    },
+    "layout": {"contentSize": "760px", "wideSize": "1240px"}
+  },
+  "styles": {
+    "color": {"background": "var(--wp--preset--color--night)", "text": "var(--wp--preset--color--text)"},
+    "typography": {"fontFamily": "var(--wp--preset--font-family--body)", "fontSize": "var(--wp--preset--font-size--medium)", "lineHeight": "1.65"},
+    "elements": {
+      "link": {"color": {"text": "var(--wp--preset--color--amber)"}},
+      "heading": {"typography": {"fontFamily": "var(--wp--preset--font-family--display)", "fontWeight": "700", "lineHeight": "1.08"}}
+    }
+  }
+}
